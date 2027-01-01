@@ -3,7 +3,6 @@
   const splash = document.getElementById("splash");
   if (!splash) return;
 
-  const imgBg = document.getElementById("splash-bg");
   const enterBtn = document.getElementById("splash-enter");
   let active = true;
   let finished = false;
@@ -85,9 +84,6 @@
   document.body.classList.add("splash-open");
   const startLang = (window.DW_detectLang && window.DW_detectLang()) || "ja";
   applySplashLang(startLang);
-  if (imgBg && !imgBg.complete) {
-    imgBg.addEventListener("load", () => {});
-  }
   window.setTimeout(() => {
     if (active && enterBtn) enterBtn.focus({ preventScroll: true });
   }, 0);
