@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' shape-rendering='crispEdges'%3E%3Crect width='16' height='16' fill='%23f7f1e4'/%3E%3Crect x='3' y='2' width='10' height='12' fill='%23c9842a'/%3E%3Crect x='4' y='3' width='8' height='10' fill='%23fffaf2'/%3E%3Crect x='6' y='6' width='4' height='1' fill='%234a3424'/%3E%3Crect x='6' y='8' width='4' height='1' fill='%234a3424'/%3E%3Crect x='6' y='10' width='3' height='1' fill='%234a3424'/%3E%3C/svg%3E" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>文豪の食卓 — Dinner with Writers</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DotGothic16&family=Press+Start+2P&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css" />
+  <link rel="stylesheet" href="css/style.css?v=20270101-1" />
+</head>
+<body>
+  <div id="splash" class="splash" role="dialog" aria-modal="true" aria-labelledby="splash-title">
+    <picture class="splash-bg-picture">
+      <source media="(max-width: 768px)" srcset="assets/splash_bg_mobile.jpg" width="720" height="1280" />
+      <img id="splash-bg" class="splash-bg" src="assets/splash_bg_pc.jpg" alt="" width="1280" height="720" draggable="false" />
+    </picture>
+    <div class="splash-ui">
+      <div class="splash-lang" role="group" aria-label="Language">
+        <button type="button" class="splash-lang-btn active" data-lang="ja" aria-pressed="true" aria-label="日本語">日</button>
+        <button type="button" class="splash-lang-btn" data-lang="zh-Hans" aria-pressed="false" aria-label="简体中文">简</button>
+        <button type="button" class="splash-lang-btn" data-lang="zh-Hant" aria-pressed="false" aria-label="繁體中文">繁</button>
+      </div>
+      <div class="splash-title-block">
+        <p id="splash-title" class="splash-title">文豪の食卓</p>
+        <p id="splash-sub" class="splash-sub">Dinner with Writers</p>
+      </div>
+      <div class="splash-footer">
+        <div class="splash-actions" role="group" aria-label="Start">
+          <button type="button" id="splash-enter" class="splash-enter" data-splash-action="map">
+            <span class="splash-enter-label" data-i18n="splashEnter">▶ 地図をひらく</span>
+          </button>
+          <button type="button" id="splash-list" class="splash-enter" data-splash-action="list">
+            <span class="splash-enter-label" data-i18n="splashList">収録の店</span>
+          </button>
+          <button type="button" id="splash-mylist" class="splash-enter" data-splash-action="fav">
+            <span class="splash-enter-label" data-i18n="splashMyList">★ お気に入り</span>
+          </button>
+        </div>
+        <p id="splash-disclaimer" class="splash-disclaimer"></p>
+      </div>
+    </div>
+  </div>
+
+  <div id="app">
+    <header class="rpg-hud">
+      <div class="hud-top-row">
+        <div class="hud-brand">
+          <span class="pixel-emblem" aria-hidden="true">本</span>
+          <div class="hud-brand-text">
+            <h1 id="ui-title">文豪の食卓</h1>
+            <p id="ui-subtitle" class="hud-subtitle">文豪が通った店の地図</p>
+          </div>
+        </div>
+        <div class="hud-stats" id="hud-stats">
+          <span class="stat-pill"><strong id="stat-writers">0</strong> <span id="ui-stat-writers">文豪</span></span>
+          <span class="stat-pill"><strong id="stat-spots">0</strong> <span id="ui-stat-spots">店舗</span></span>
+          <span class="stat-pill"><strong id="stat-visits">0</strong> <span id="ui-stat-visits">記録</span></span>
+        </div>
+        <div class="hud-end">
+          <div class="hud-lang" role="group" aria-label="Language">
+            <button class="rpg-btn lang-btn active" type="button" data-lang="ja" aria-label="日本語"><span class="lang-full">日本語</span><span class="lang-short">日</span></button>
+            <button class="rpg-btn lang-btn" type="button" data-lang="zh-Hans" aria-label="简体中文"><span class="lang-full">简体中文</span><span class="lang-short">简</span></button>
+            <button class="rpg-btn lang-btn" type="button" data-lang="zh-Hant" aria-label="繁體中文"><span class="lang-full">繁體中文</span><span class="lang-short">繁</span></button>
+          </div>
+          <div class="hud-mobile-actions">
+            <button id="btn-fav-mobile" class="rpg-btn fav-hud-btn" type="button" aria-label="お気に入り">★ <span id="fav-count-mobile">0</span></button>
+            <button id="btn-list-mobile" class="rpg-btn" type="button" aria-label="収録の店">店</button>
+            <button id="btn-filters" class="rpg-btn filter-open-btn" type="button" aria-expanded="false" aria-controls="filter-panel">
+              <span id="ui-filter-btn">絞り込み</span>
+              <span id="filter-badge" class="filter-badge" hidden>0</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="hud-filter-row" id="filter-panel">
+        <div class="filter-sheet-bar">
+          <span id="ui-filter-heading">絞り込み</span>
+        </div>
+        <div class="writer-filter-group" id="writer-filters"></div>
+        <div class="extra-filters">
+          <div class="search-wrap">
+            <input id="search-input" class="rpg-search" type="search" enterkeyhint="search" autocomplete="off" spellcheck="false" placeholder="店名・文豪・エリアで探す" aria-label="店名・文豪・エリアで探す" />
+            <button id="search-clear" class="search-clear" type="button" hidden aria-label="検索をクリア">✕</button>
+          </div>
+          <select id="cuisine-select" class="rpg-select" aria-label="Cuisine"></select>
+          <select id="prefecture-select" class="rpg-select" aria-label="都道府県で探す">
+            <option value="all">都道府県で探す</option>
+          </select>
+          <button id="btn-hide-closed" class="rpg-btn toggle-btn" type="button" aria-pressed="false"><span id="ui-hide-closed">閉店を隠す</span></button>
+          <button id="btn-fav" class="rpg-btn fav-hud-btn" type="button">★ <span id="ui-fav-btn">お気に入り</span> (<span id="fav-count">0</span>)</button>
+          <button id="btn-list" class="rpg-btn" type="button"><span id="ui-list-btn">収録の店</span></button>
+        </div>
+        <div class="year-filter" id="year-filter">
+          <div class="year-filter-head">
+            <span id="ui-year-label">期間</span>
+            <strong id="year-range-label">1959</strong>
+            <button id="btn-year-all" class="rpg-btn year-all-btn" type="button"><span id="ui-year-all">全期間</span></button>
+          </div>
+          <div class="year-sliders">
+            <label class="year-slider-row">
+              <span id="ui-year-from">開始</span>
+              <input id="year-from" type="range" min="1959" max="1959" step="1" value="1959" />
+              <span id="year-from-value">1959</span>
+            </label>
+            <label class="year-slider-row">
+              <span id="ui-year-to">終了</span>
+              <input id="year-to" type="range" min="1959" max="1959" step="1" value="1959" />
+              <span id="year-to-value">1959</span>
+            </label>
+          </div>
+        </div>
+        <div class="filter-sheet-footer">
+          <button id="btn-filter-done" class="rpg-btn filter-done-btn" type="button"><span id="ui-filter-done">閉じる</span></button>
+        </div>
+      </div>
+    </header>
+
+    <div id="filter-backdrop" class="filter-backdrop" hidden></div>
+
+    <main class="map-stage">
+      <div id="map"></div>
+
+      <aside id="list-drawer" class="rpg-window ranking-drawer hidden">
+        <div class="rpg-window-header">
+          <span id="ui-list-title">収録の店</span>
+          <button id="close-list" class="rpg-close-btn" aria-label="Close">✕</button>
+        </div>
+        <p id="ui-list-note" class="ranking-sort-note">いま地図に出ている店です。</p>
+        <div id="shop-list" class="ranking-list"></div>
+      </aside>
+
+      <aside id="fav-drawer" class="rpg-window ranking-drawer fav-drawer hidden">
+        <div class="rpg-window-header">
+          <span id="ui-fav-title">★ お気に入りの店</span>
+          <button id="close-fav" class="rpg-close-btn" aria-label="Close">✕</button>
+        </div>
+        <div class="fav-toolbar"><button id="btn-fav-only" class="rpg-btn toggle-btn">★ <span id="ui-fav-only">★のみ表示</span></button></div>
+        <div id="fav-list" class="ranking-list"></div>
+      </aside>
+
+      <div id="dialog-backdrop" class="dialog-backdrop hidden" hidden></div>
+      <section id="rpg-dialog" class="rpg-window rpg-dialog hidden" aria-live="polite" role="dialog" aria-modal="true"></section>
+
+      <div id="map-legend" class="rpg-window map-legend">
+        <button id="legend-toggle" class="legend-toggle" type="button"><span>◆</span> <span id="ui-legend-title">凡例</span> <span id="legend-caret">▾</span></button>
+        <ul id="legend-body" class="legend-body">
+          <li><span class="lg-ico"><span class="rpg-pin"><span class="cdot cdot-japanese"></span></span></span><span class="lg-txt" id="lg-normal"></span></li>
+          <li><span class="lg-ico"><span class="rpg-pin closed"><span class="cdot cdot-closed"></span></span></span><span class="lg-txt" id="lg-closed"></span></li>
+          <li><span class="lg-ico"><span class="rpg-pin fav"><span class="cdot cdot-japanese"></span><span class="rpg-pin-star">★</span></span></span><span class="lg-txt" id="lg-fav"></span></li>
+          <li id="lg-cluster-row" hidden><span class="lg-ico"><span class="rpg-cluster lg-cluster">2</span></span><span class="lg-txt" id="lg-cluster"></span></li>
+        </ul>
+      </div>
+
+      <div id="map-hint" class="rpg-window map-hint">
+        <span class="dialog-cursor">▶</span>
+        <span id="ui-hint-text">地図の印を押すと、店と文豪の記録が開きます。</span>
+      </div>
+    </main>
+
+    <div id="status-backdrop" class="status-backdrop hidden" hidden></div>
+    <aside id="status-drawer" class="rpg-window status-drawer hidden" role="dialog" aria-modal="true" aria-labelledby="ui-status-title">
+      <div class="rpg-window-header">
+        <span id="ui-status-title">文豪</span>
+        <button id="close-status" class="rpg-close-btn" type="button" aria-label="Close">✕</button>
+      </div>
+      <div id="status-body" class="status-body"></div>
+    </aside>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+  <script src="js/i18n.js?v=20270101-1"></script>
+  <script>
+    (function () {
+      var lang = (window.DW_detectLang && window.DW_detectLang()) || "ja";
+      document.documentElement.lang = lang;
+      window.DW_SPLASH_LANG = lang;
+      if (window.DW_applyI18n) window.DW_applyI18n(lang);
+    })();
+  </script>
+  <script src="js/portraits.js?v=20270101-1"></script>
+  <script src="js/splash.js?v=20270101-1"></script>
+  <script src="js/app.js?v=20270101-1"></script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+[
+  {
+    "id": "kafu",
+    "name": {
+      "ja": "永井荷風",
+      "zh-Hans": "永井荷风",
+      "zh-Hant": "永井荷風"
+    },
+    "reading": "ながい かふう",
+    "birth": "1879-12-03",
+    "death": "1959-04-30",
+    "portrait": "kafu",
+    "sources": [
+      {
+        "title": "市川市立図書館「永井荷風」",
+        "url": "https://www.city.ichikawa.lg.jp/site/library/6897.html"
+      },
+      {
+        "title": "コトバンク「永井荷風」",
+        "url": "https://kotobank.jp/word/%E6%B0%B8%E4%BA%95%E8%8D%B7%E9%A2%A8-17149"
+      },
+      {
+        "title": "Wikipedia「永井荷風」",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B0%B8%E4%BA%95%E8%8D%B7%E9%A2%A8"
+      }
+    ]
+  }
+]

@@ -1,0 +1,43 @@
+[
+  {
+    "id": "daikokuya-ichikawa",
+    "name": "大黒家",
+    "reading": "だいこくや",
+    "address": "千葉県市川市八幡3-26-5",
+    "area": "千葉・市川市",
+    "lat": 35.724419,
+    "lng": 139.927521,
+    "geo_source": "国土地理院 住所検索（八幡三丁目２６番５号）",
+    "category": "japanese",
+    "status": "closed",
+    "closed": "2017-06",
+    "tabelog_url": "https://tabelog.com/chiba/A1202/A120202/12000794/",
+    "note": {
+      "ja": "京成八幡駅近くの日本料理店。2017年6月に閉店。建物はその後「大人の学び舎 大黒家」として使われている。",
+      "zh-Hans": "京成八幡站附近的日本料理店。2017年6月停业。建筑后来用作“大人の学び舎 大黒家”。",
+      "zh-Hant": "京成八幡站附近的日本料理店。2017年6月歇業。建築後來用作「大人の学び舎 大黒家」。"
+    },
+    "sources": [
+      {
+        "title": "食べログ「大黒家」（閉店）",
+        "url": "https://tabelog.com/chiba/A1202/A120202/12000794/"
+      },
+      {
+        "title": "大人の学び舎 大黒家 アクセス",
+        "url": "https://www.ichishin-daikokuya.com/profile/"
+      },
+      {
+        "title": "テレビ東京「出没！アド街ック天国」2016年9月10日",
+        "url": "https://www.tv-tokyo.co.jp/adomachi/backnumber/20160910/127134.html"
+      },
+      {
+        "title": "市川にゅ～す「京成八幡駅前の大黒家が閉店」（2017年7月4日）",
+        "url": "https://ichi-24.jp/archives/1242"
+      },
+      {
+        "title": "Wikipedia「永井荷風」注：大黒家は2017年6月をもって閉店",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B0%B8%E4%BA%95%E8%8D%B7%E9%A2%A8"
+      }
+    ]
+  }
+]
