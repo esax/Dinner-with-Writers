@@ -11,7 +11,7 @@
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
   <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" />
   <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css" />
-  <link rel="stylesheet" href="css/style.css?v=20270101-1" />
+  <link rel="stylesheet" href="css/style.css?v=20270101-2" />
 </head>
 <body>
   <div id="splash" class="splash" role="dialog" aria-modal="true" aria-labelledby="splash-title">
@@ -35,7 +35,7 @@
             <span class="splash-enter-label" data-i18n="splashEnter">▶ 地図をひらく</span>
           </button>
           <button type="button" id="splash-list" class="splash-enter" data-splash-action="list">
-            <span class="splash-enter-label" data-i18n="splashList">収録の店</span>
+            <span class="splash-enter-label" data-i18n="splashList">TOP</span>
           </button>
           <button type="button" id="splash-mylist" class="splash-enter" data-splash-action="fav">
             <span class="splash-enter-label" data-i18n="splashMyList">★ お気に入り</span>
@@ -69,7 +69,7 @@
           </div>
           <div class="hud-mobile-actions">
             <button id="btn-fav-mobile" class="rpg-btn fav-hud-btn" type="button" aria-label="お気に入り">★ <span id="fav-count-mobile">0</span></button>
-            <button id="btn-list-mobile" class="rpg-btn" type="button" aria-label="収録の店">店</button>
+            <button id="btn-list-mobile" class="rpg-btn" type="button" aria-label="TOP">TOP</button>
             <button id="btn-filters" class="rpg-btn filter-open-btn" type="button" aria-expanded="false" aria-controls="filter-panel">
               <span id="ui-filter-btn">絞り込み</span>
               <span id="filter-badge" class="filter-badge" hidden>0</span>
@@ -94,7 +94,7 @@
           </select>
           <button id="btn-hide-closed" class="rpg-btn toggle-btn" type="button" aria-pressed="false"><span id="ui-hide-closed">閉店を隠す</span></button>
           <button id="btn-fav" class="rpg-btn fav-hud-btn" type="button">★ <span id="ui-fav-btn">お気に入り</span> (<span id="fav-count">0</span>)</button>
-          <button id="btn-list" class="rpg-btn" type="button"><span id="ui-list-btn">収録の店</span></button>
+          <button id="btn-list" class="rpg-btn" type="button"><span id="ui-list-btn">TOP</span></button>
         </div>
         <div class="year-filter" id="year-filter">
           <div class="year-filter-head">
@@ -128,10 +128,10 @@
 
       <aside id="list-drawer" class="rpg-window ranking-drawer hidden">
         <div class="rpg-window-header">
-          <span id="ui-list-title">収録の店</span>
+          <span id="ui-list-title">記録の多い店</span>
           <button id="close-list" class="rpg-close-btn" aria-label="Close">✕</button>
         </div>
-        <p id="ui-list-note" class="ranking-sort-note">いま地図に出ている店です。</p>
+        <p id="ui-list-note" class="ranking-sort-note">いま地図に出ている店を、文豪の記録が多い順に並べています。</p>
         <div id="shop-list" class="ranking-list"></div>
       </aside>
 
@@ -175,7 +175,7 @@
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
-  <script src="js/i18n.js?v=20270101-1"></script>
+  <script src="js/i18n.js?v=20270101-2"></script>
   <script>
     (function () {
       var lang = (window.DW_detectLang && window.DW_detectLang()) || "ja";
@@ -184,8 +184,8 @@
       if (window.DW_applyI18n) window.DW_applyI18n(lang);
     })();
   </script>
-  <script src="js/portraits.js?v=20270101-1"></script>
-  <script src="js/splash.js?v=20270101-1"></script>
-  <script src="js/app.js?v=20270101-1"></script>
+  <script src="js/portraits.js?v=20270101-2"></script>
+  <script src="js/splash.js?v=20270101-2"></script>
+  <script src="js/app.js?v=20270101-2"></script>
 </body>
 </html>

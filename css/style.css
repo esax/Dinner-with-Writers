@@ -333,6 +333,8 @@ html, body {
 }
 .ranking-item:hover, .ranking-item.sel { border-color: var(--accent); background: #fff6ee; }
 .ranking-name { font-size: 14px; }
+.ranking-item-top { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+.ranking-count { flex: none; font-size: 12px; color: var(--accent); }
 .ranking-sub { font-size: 12px; color: var(--muted); margin-top: 4px; }
 .fav-empty { padding: 12px; font-size: 13px; line-height: 1.5; }
 .fav-toolbar { padding: 8px; }

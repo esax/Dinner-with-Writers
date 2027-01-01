@@ -10,18 +10,295 @@
     "birth": "1879-12-03",
     "death": "1959-04-30",
     "portrait": "kafu",
+    "portrait_note": {
+      "ja": "1927年の写真から作った24×24の肖像。",
+      "zh-Hans": "根据1927年照片制作的24×24肖像。",
+      "zh-Hant": "根據1927年照片製作的24×24肖像。"
+    },
     "sources": [
       {
         "title": "市川市立図書館「永井荷風」",
         "url": "https://www.city.ichikawa.lg.jp/site/library/6897.html"
       },
       {
-        "title": "コトバンク「永井荷風」",
-        "url": "https://kotobank.jp/word/%E6%B0%B8%E4%BA%95%E8%8D%B7%E9%A2%A8-17149"
-      },
-      {
         "title": "Wikipedia「永井荷風」",
         "url": "https://ja.wikipedia.org/wiki/%E6%B0%B8%E4%BA%95%E8%8D%B7%E9%A2%A8"
+      }
+    ]
+  },
+  {
+    "id": "akutagawa",
+    "name": {
+      "ja": "芥川龍之介",
+      "zh-Hans": "芥川龙之介",
+      "zh-Hant": "芥川龍之介"
+    },
+    "reading": "あくたがわ りゅうのすけ",
+    "birth": "1892-03-01",
+    "death": "1927-07-24",
+    "portrait": "akutagawa",
+    "portrait_note": {
+      "ja": "パブリックドメインの写真から作った24×24の肖像。",
+      "zh-Hans": "根据公共领域照片制作的24×24肖像。",
+      "zh-Hant": "根據公共領域照片製作的24×24肖像。"
+    },
+    "sources": [
+      {
+        "title": "Wikipedia「芥川龍之介」",
+        "url": "https://ja.wikipedia.org/wiki/%E8%8A%A5%E5%B7%9D%E9%BE%8D%E4%B9%8B%E4%BB%8B"
+      }
+    ]
+  },
+  {
+    "id": "soseki",
+    "name": {
+      "ja": "夏目漱石",
+      "zh-Hans": "夏目漱石",
+      "zh-Hant": "夏目漱石"
+    },
+    "reading": "なつめ そうせき",
+    "birth": "1867-02-09",
+    "death": "1916-12-09",
+    "portrait": "soseki",
+    "portrait_note": {
+      "ja": "1912年の写真から作った24×24の肖像。",
+      "zh-Hans": "根据1912年照片制作的24×24肖像。",
+      "zh-Hant": "根據1912年照片製作的24×24肖像。"
+    },
+    "sources": [
+      {
+        "title": "Wikipedia「夏目漱石」",
+        "url": "https://ja.wikipedia.org/wiki/%E5%A4%8F%E7%9B%AE%E6%BC%B1%E7%9F%B3"
+      }
+    ]
+  },
+  {
+    "id": "kyoka",
+    "name": {
+      "ja": "泉鏡花",
+      "zh-Hans": "泉镜花",
+      "zh-Hant": "泉鏡花"
+    },
+    "reading": "いずみ きょうか",
+    "birth": "1873-11-04",
+    "death": "1939-09-07",
+    "portrait": "kyoka",
+    "portrait_note": {
+      "ja": "パブリックドメインの写真から作った24×24の肖像。",
+      "zh-Hans": "根据公共领域照片制作的24×24肖像。",
+      "zh-Hant": "根據公共領域照片製作的24×24肖像。"
+    },
+    "sources": [
+      {
+        "title": "Wikipedia「泉鏡花」",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B3%89%E9%8F%A1%E8%8A%B1"
+      }
+    ]
+  },
+  {
+    "id": "ikenami",
+    "name": {
+      "ja": "池波正太郎",
+      "zh-Hans": "池波正太郎",
+      "zh-Hant": "池波正太郎"
+    },
+    "reading": "いけなみ しょうたろう",
+    "birth": "1923-01-25",
+    "death": "1990-05-03",
+    "portrait": "ikenami",
+    "portrait_note": {
+      "ja": "使えるパブリックドメイン写真を確認できなかったため、写真ではない記号的な肖像。",
+      "zh-Hans": "未能确认可用的公共领域照片，因此使用非照片的示意肖像。",
+      "zh-Hant": "未能確認可用的公共領域照片，因此使用非照片的示意肖像。"
+    },
+    "sources": [
+      {
+        "title": "Wikipedia「池波正太郎」",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B1%A0%E6%B3%A2%E6%AD%A3%E5%A4%AA%E9%83%8E"
+      }
+    ]
+  },
+  {
+    "id": "mishima",
+    "name": {
+      "ja": "三島由紀夫",
+      "zh-Hans": "三岛由纪夫",
+      "zh-Hant": "三島由紀夫"
+    },
+    "reading": "みしま ゆきお",
+    "birth": "1925-01-14",
+    "death": "1970-11-25",
+    "portrait": "mishima",
+    "portrait_note": {
+      "ja": "1955年、土門拳撮影の写真から作った24×24の肖像。",
+      "zh-Hans": "根据1955年土门拳拍摄的照片制作的24×24肖像。",
+      "zh-Hant": "根據1955年土門拳拍攝的照片製作的24×24肖像。"
+    },
+    "sources": [
+      {
+        "title": "Wikipedia「三島由紀夫」",
+        "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%B3%B6%E7%94%B1%E7%B4%80%E5%A4%AB"
+      }
+    ]
+  },
+  {
+    "id": "kawabata",
+    "name": {
+      "ja": "川端康成",
+      "zh-Hans": "川端康成",
+      "zh-Hant": "川端康成"
+    },
+    "reading": "かわばた やすなり",
+    "birth": "1899-06-14",
+    "death": "1972-04-16",
+    "portrait": "kawabata",
+    "portrait_note": {
+      "ja": "1953年、土門拳撮影の写真から作った24×24の肖像。写真集『風貌』（1953年）に収録。",
+      "zh-Hans": "根据1953年土门拳拍摄的照片制作的24×24肖像。收入摄影集《风貌》（1953年）。",
+      "zh-Hant": "根據1953年土門拳拍攝的照片製作的24×24肖像。收入攝影集《風貌》（1953年）。"
+    },
+    "sources": [
+      {
+        "title": "Wikipedia「川端康成」",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E7%AB%AF%E5%BA%B7%E6%88%90"
+      }
+    ]
+  },
+  {
+    "id": "ango",
+    "name": {
+      "ja": "坂口安吾",
+      "zh-Hans": "坂口安吾",
+      "zh-Hant": "坂口安吾"
+    },
+    "reading": "さかぐち あんご",
+    "birth": "1906-10-20",
+    "death": "1955-02-17",
+    "portrait": "ango",
+    "portrait_note": {
+      "ja": "1946年、林忠彦撮影の写真から作った24×24の肖像。",
+      "zh-Hans": "根据1946年林忠彦拍摄的照片制作的24×24肖像。",
+      "zh-Hant": "根據1946年林忠彥拍攝的照片製作的24×24肖像。"
+    },
+    "sources": [
+      {
+        "title": "Wikipedia「坂口安吾」",
+        "url": "https://ja.wikipedia.org/wiki/%E5%9D%82%E5%8F%A3%E5%AE%89%E5%90%BE"
+      }
+    ]
+  },
+  {
+    "id": "murakami",
+    "name": {
+      "ja": "村上春樹",
+      "zh-Hans": "村上春树",
+      "zh-Hant": "村上春樹"
+    },
+    "reading": "むらかみ はるき",
+    "birth": "1949-01-12",
+    "death": null,
+    "portrait": "murakami",
+    "portrait_note": {
+      "ja": "存命の作家のため写真は使わず、記号的な肖像。",
+      "zh-Hans": "在世作家，不使用照片，改用示意肖像。",
+      "zh-Hant": "在世作家，不使用照片，改用示意肖像。"
+    },
+    "sources": [
+      {
+        "title": "Wikipedia「村上春樹」",
+        "url": "https://ja.wikipedia.org/wiki/%E6%9D%91%E4%B8%8A%E6%98%A5%E6%A8%B9"
+      }
+    ]
+  },
+  {
+    "id": "dazai",
+    "name": {
+      "ja": "太宰治",
+      "zh-Hans": "太宰治",
+      "zh-Hant": "太宰治"
+    },
+    "reading": "だざい おさむ",
+    "birth": "1909-06-19",
+    "death": "1948-06-13",
+    "portrait": "dazai",
+    "portrait_note": {
+      "ja": "1948年2月撮影、同年刊の写真から作った24×24の肖像。",
+      "zh-Hans": "根据1948年2月拍摄、同年刊行的照片制作的24×24肖像。",
+      "zh-Hant": "根據1948年2月拍攝、同年刊行的照片製作的24×24肖像。"
+    },
+    "sources": [
+      {
+        "title": "青空文庫「人間失格」",
+        "url": "https://www.aozora.gr.jp/cards/000035/card301.html"
+      }
+    ]
+  },
+  {
+    "id": "shiki",
+    "name": {
+      "ja": "正岡子規",
+      "zh-Hans": "正冈子规",
+      "zh-Hant": "正岡子規"
+    },
+    "reading": "まさおか しき",
+    "birth": "1867-10-14",
+    "death": "1902-09-19",
+    "portrait": "shiki",
+    "portrait_note": {
+      "ja": "1890年の写真から作った24×24の肖像。",
+      "zh-Hans": "根据1890年照片制作的24×24肖像。",
+      "zh-Hant": "根據1890年照片製作的24×24肖像。"
+    },
+    "sources": [
+      {
+        "title": "Wikipedia「正岡子規」",
+        "url": "https://ja.wikipedia.org/wiki/%E6%AD%A3%E5%B2%A1%E5%AD%90%E8%A6%8F"
+      }
+    ]
+  },
+  {
+    "id": "shiba",
+    "name": {
+      "ja": "司馬遼太郎",
+      "zh-Hans": "司马辽太郎",
+      "zh-Hant": "司馬遼太郎"
+    },
+    "reading": "しば りょうたろう",
+    "birth": "1923-08-07",
+    "death": "1996-02-12",
+    "portrait": "shiba",
+    "portrait_note": {
+      "ja": "使えるパブリックドメイン写真を確認できなかったため、写真ではない記号的な肖像。",
+      "zh-Hans": "未能确认可用的公共领域照片，因此使用非照片的示意肖像。",
+      "zh-Hant": "未能確認可用的公共領域照片，因此使用非照片的示意肖像。"
+    },
+    "sources": [
+      {
+        "title": "Wikipedia「司馬遼太郎」",
+        "url": "https://ja.wikipedia.org/wiki/%E5%8F%B8%E9%A6%AC%E9%81%BC%E5%A4%AA%E9%83%8E"
+      }
+    ]
+  },
+  {
+    "id": "osaka",
+    "name": {
+      "ja": "逢坂剛",
+      "zh-Hans": "逢坂刚",
+      "zh-Hant": "逢坂剛"
+    },
+    "reading": "おうさか ごう",
+    "birth": "1943-11-01",
+    "death": null,
+    "portrait": "osaka",
+    "portrait_note": {
+      "ja": "存命の作家のため写真は使わず、記号的な肖像。",
+      "zh-Hans": "在世作家，不使用照片，改用示意肖像。",
+      "zh-Hant": "在世作家，不使用照片，改用示意肖像。"
+    },
+    "sources": [
+      {
+        "title": "Wikipedia「逢坂剛」",
+        "url": "https://ja.wikipedia.org/wiki/%E9%80%A2%E5%9D%82%E5%89%9B"
       }
     ]
   }

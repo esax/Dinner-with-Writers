@@ -97,6 +97,12 @@
     });
   }
 
+  function visitsForView(r) {
+    const visits = visitsForPeriod(r);
+    if (!state.writerFilters.size) return visits;
+    return visits.filter((v) => state.writerFilters.has(v.writer_id));
+  }
+
   function yearRangeActive() {
     return state.yearFrom > state.yearMin || state.yearTo < state.yearMax;
   }
@@ -260,7 +266,7 @@
     const writerIds = new Set();
     let records = 0;
     state.filtered.forEach((r) => {
-      visitsForPeriod(r).forEach((v) => {
+      visitsForView(r).forEach((v) => {
         records += 1;
         writerIds.add(v.writer_id);
       });
@@ -343,23 +349,39 @@
     [...counts.keys()].sort().forEach((name) => add(name, name + " (" + counts.get(name) + ")"));
   }
 
-  function listItemHtml(r) {
+  function rankingStats(r) {
+    const visits = visitsForView(r);
+    const writers = new Set(visits.map((v) => v.writer_id));
+    return { visits: visits.length, writers: writers.size };
+  }
+
+  function compareRanking(a, b) {
+    const sa = rankingStats(a);
+    const sb = rankingStats(b);
+    return sb.writers - sa.writers || sb.visits - sa.visits || String(a.name).localeCompare(String(b.name), "ja");
+  }
+
+  function listItemHtml(r, i) {
     const L10N = t();
     const closed = r.status === "closed" ? ' <span class="badge-closed">' + esc(L10N.closed) + "</span>" : "";
-    const writers = [...new Set((r.visits || []).map((v) => writerName(v.writer_id)))].join("・");
+    const stats = rankingStats(r);
+    const writers = [...new Set(visitsForView(r).map((v) => writerName(v.writer_id)))].join("・");
+    const rank = (i == null ? "" : (i + 1) + ". ");
     return '<div class="ranking-item' + (state.selectedId === r.id ? " sel" : "") + '" data-id="' + esc(r.id) + '">' +
-      '<div class="ranking-name">' + esc(r.name) + closed + "</div>" +
+      '<div class="ranking-item-top"><div class="ranking-name">' + rank + esc(r.name) + closed + "</div>" +
+      '<span class="ranking-count">' + stats.writers + esc(L10N.rankingWriters) + " · " + stats.visits + esc(L10N.rankingRecords) + "</span></div>" +
       '<div class="ranking-sub">' + esc(r.area || r.address || "") + (writers ? " · " + esc(writers) : "") + "</div></div>";
   }
 
   function renderLists() {
     const list = document.getElementById("shop-list");
-    list.innerHTML = state.filtered.map(listItemHtml).join("") || "";
+    const ranked = state.filtered.slice().sort(compareRanking);
+    list.innerHTML = ranked.map((r, i) => listItemHtml(r, i)).join("") || "";
     const favs = [...state.favs].map((id) => state.byId.get(id)).filter(Boolean);
     const favList = document.getElementById("fav-list");
     const L10N = t();
     favList.innerHTML = favs.length
-      ? favs.map(listItemHtml).join("")
+      ? favs.map((r) => listItemHtml(r, null)).join("")
       : '<div class="fav-empty"><p>' + esc(L10N.favEmpty) + '</p><button type="button" class="rpg-btn" id="btn-fav-view-map">' + esc(L10N.favViewMap) + "</button></div>";
     const viewMap = document.getElementById("btn-fav-view-map");
     if (viewMap) viewMap.onclick = () => hideDrawers();
@@ -506,6 +528,7 @@
         '<div class="status-basic-row"><dt>' + esc(L10N.statusDeath) + "</dt><dd>" + esc(w.death || "") + "</dd></div>" +
         '<div class="status-basic-row"><dt>' + esc(L10N.statusReading) + "</dt><dd>" + esc(w.reading || "") + "</dd></div>" +
       "</dl>" +
+      (w.portrait_note ? '<div class="dialog-note" style="margin-top:8px">' + esc(loc(w.portrait_note)) + "</div>" : "") +
       '<div class="dialog-section-label" style="margin-top:10px">' + esc(L10N.statusSpots) + "</div>" +
       spots.map((r) => '<button type="button" class="status-shop" data-home-id="' + esc(r.id) + '">' + esc(r.name) + "</button>").join("") +
       '<div class="dialog-section-label" style="margin-top:10px">' + esc(L10N.sourcesLabel) + "</div>" +
@@ -735,6 +758,7 @@
     });
     initMap();
     bindEvents();
+    fitAllSpots();
     const yearBox = document.getElementById("year-filter");
     if (yearBox) yearBox.hidden = state.yearMin === state.yearMax;
     if (isMobile()) {
@@ -744,10 +768,20 @@
     syncYearControls();
     applyStaticText();
     updateMarkers();
-    if (state.data.length === 1 && map) {
+    setTimeout(() => {
+      if (map) map.invalidateSize();
+      fitAllSpots();
+    }, 300);
+  }
+
+  function fitAllSpots() {
+    if (!map || !state.data.length) return;
+    if (state.data.length === 1) {
       map.setView([state.data[0].lat, state.data[0].lng], 16, { animate: false });
+      return;
     }
-    setTimeout(() => map && map.invalidateSize(), 300);
+    const bounds = L.latLngBounds(state.data.filter((r) => r.lat != null).map((r) => [r.lat, r.lng]));
+    if (bounds.isValid()) map.fitBounds(bounds.pad(0.18), { animate: false, maxZoom: 14 });
   }
 
   boot().catch((err) => console.error("Boot error:", err));
