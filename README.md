@@ -28,7 +28,7 @@ python3 -m http.server 8080
 
 | ファイル | 内容 |
 | --- | --- |
-| `data/writers.json` | 文豪。名前（日本語・簡体字・繁体字）、読み、生没年、肖像の id |
+| `data/writers.json` | 文豪。名前（日本語・簡体字・繁体字）、読み、生没年、肖像の id、略歴、代表作、出典 |
 | `data/restaurants.json` | 店。名前、住所、緯度経度、料理の種類、営業中か閉店か、任意の食べログ URL |
 | `data/visits.json` | 文豪と店のつながり。時期または年、食べたもの、3言語の短いメモ、出典 |
 
@@ -47,7 +47,7 @@ python3 tools/make_portrait.py \
   --data-uri
 ```
 
-3. 出力された `<img class="px24" ...>` を `js/portraits.js` の `window.DW_PIXELS` に、同じ `id` で追加する。
+3. 出力された `<img class="px24" ...>` を `js/portraits.js` の `window.DW_PIXELS` に、同じ `id` で追加する。肖像がまだ無い文豪は `portrait` を省略するか、`js/portraits.js` にその `id` を書かない。画面は共通の灰色の既定肖像（疑問符）を出す。
 4. その文豪が通った店を、下の手順で `restaurants.json` と `visits.json` に足す。
 
 肖像は 24×24 です。細かく描き込む必要はなく、誰か分かる程度で足ります。表示は `image-rendering: pixelated` で拡大します。
@@ -96,5 +96,5 @@ python3 tools/make_portrait.py \
 - 川端康成: 1953年、土門拳撮影。写真集『風貌』（1953年）による。
 - 坂口安吾: 1946年、林忠彦撮影。
 - 太宰治: 1948年2月撮影、同年刊『太宰治全集』第1巻。
-- 池波正太郎、司馬遼太郎: 使えるパブリックドメイン写真を確認できなかったため、写真ではない記号的な肖像。
-- 村上春樹、逢坂剛: 存命のため写真は使わず、記号的な肖像。
+- 池波正太郎、司馬遼太郎、村上春樹、逢坂剛: 使える肖像写真がまだ無いため、共通の灰色の既定肖像（疑問符）を使う。
+- 既定肖像: `assets/pixel24/default_24.png`。文豪に肖像が無いときの自動の代わり。

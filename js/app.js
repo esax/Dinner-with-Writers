@@ -65,7 +65,7 @@
     return w ? loc(w.name) : id;
   }
   function portrait(id, cls) {
-    const html = PIX[id] || "";
+    const html = PIX[id] || PIX.default || "";
     return '<span class="px24-wrap ' + (cls || "") + '" role="img" aria-label="' + esc(writerName(id)) + '">' + html + "</span>";
   }
   function cuisineDot(cat) {
@@ -73,6 +73,19 @@
     return '<span class="cdot cdot-' + key + '" aria-hidden="true"></span>';
   }
   function isMobile() { return mobileQuery.matches; }
+  function preferPanel() {
+    if (isMobile()) return true;
+    if ((navigator.maxTouchPoints || 0) > 0) return true;
+    return window.matchMedia("(pointer: coarse)").matches;
+  }
+  let detailGuardUntil = 0;
+  function armDetailGuard() {
+    detailGuardUntil = Date.now() + 550;
+    const panel = document.getElementById("rpg-dialog");
+    panel.classList.add("detail-guard");
+    window.setTimeout(() => panel.classList.remove("detail-guard"), 550);
+  }
+  function detailGuarded() { return Date.now() < detailGuardUntil; }
 
   function detectPrefecture(address) {
     const text = address || "";
@@ -142,6 +155,22 @@
     }).join("") + "</ol>";
   }
 
+  function shopLinksHtml(r) {
+    const L10N = t();
+    const bits = [];
+    if (r.official_url) {
+      bits.push('<a class="rpg-btn shop-link" href="' + esc(r.official_url) + '" target="_blank" rel="noopener noreferrer">' + esc(L10N.officialBtn) + "</a>");
+    }
+    if (r.tabelog_url) {
+      const rating = (typeof r.tabelog_rating === "number") ? " " + r.tabelog_rating.toFixed(2) : "";
+      const closed = r.status === "closed" ? " · " + L10N.closed : "";
+      const date = r.tabelog_rating_date ? ' title="' + esc(L10N.tabelogRead + " " + r.tabelog_rating_date) + '"' : "";
+      bits.push('<a class="rpg-btn shop-link"' + date + ' href="' + esc(r.tabelog_url) + '" target="_blank" rel="noopener noreferrer">' + esc(L10N.tabelogBtn) + rating + esc(closed) + "</a>");
+    }
+    if (!bits.length) return "";
+    return '<div class="shop-links">' + bits.join("") + "</div>";
+  }
+
   function cardHtml(r) {
     const L10N = t();
     const visits = visitsForPeriod(r);
@@ -172,9 +201,8 @@
           '<button type="button" class="rpg-close-btn card-close" aria-label="Close">✕</button>' +
         "</div>" +
       "</div>" +
-      '<div class="dialog-meta-bar"><span class="meta-badge">' + cuisineDot(r.category) + " " + esc(genre) + "</span>" +
-        (r.tabelog_url ? ' <a class="rpg-btn" href="' + esc(r.tabelog_url) + '" target="_blank" rel="noopener noreferrer">' + esc(L10N.tabelogBtn) + "</a>" : "") +
-      "</div>" +
+      '<div class="dialog-meta-bar"><span class="meta-badge">' + cuisineDot(r.category) + " " + esc(genre) + "</span></div>" +
+      shopLinksHtml(r) +
       '<div class="dialog-block"><div class="dialog-section-label">' + esc(L10N.addressLabel) + "</div><div class=\"dialog-address\">" + esc(r.address || "") + "</div></div>" +
       (r.note ? '<div class="dialog-block"><div class="dialog-section-label">' + esc(L10N.statusLabel) + "</div><div class=\"dialog-note\">" + esc(loc(r.note)) + "</div></div>" : "") +
       '<div class="dialog-block"><div class="dialog-section-label">' + esc(L10N.partyLabel) + "</div>" + visitBlocks + "</div>" +
@@ -221,7 +249,7 @@
     });
     map.addLayer(clusterGroup);
     map.on("popupopen", (e) => {
-      if (isMobile()) {
+      if (preferPanel()) {
         map.closePopup();
         renderSidePanel();
         return;
@@ -252,11 +280,11 @@
     const layers = [];
     state.filtered.forEach((r) => {
       const marker = L.marker([r.lat, r.lng], { icon: buildPinIcon(r), title: r.name });
-      if (!isMobile()) marker.bindPopup(() => cardHtml(r), { className: "rpg-popup", maxWidth: 420, closeButton: false });
+      if (!preferPanel()) marker.bindPopup(() => cardHtml(r), { className: "rpg-popup", maxWidth: 420, maxHeight: 420, closeButton: false });
       marker.on("click", () => {
         state.selectedId = r.id;
         document.getElementById("map-hint").classList.add("hidden");
-        if (isMobile()) renderSidePanel();
+        if (preferPanel()) renderSidePanel();
         renderLists();
       });
       markerById.set(r.id, marker);
@@ -277,6 +305,7 @@
     const clusterRow = document.getElementById("lg-cluster-row");
     if (clusterRow) clusterRow.hidden = state.data.length < 2;
     renderWriterFilters();
+    renderWriterStrip();
     renderPrefectureSelect();
     renderLists();
     updateFavButtons();
@@ -284,7 +313,7 @@
     if (state.selectedId) {
       const still = state.filtered.some((r) => r.id === state.selectedId);
       if (!still) closeDetailView();
-      else if (!document.getElementById("rpg-dialog").classList.contains("hidden") || isMobile()) renderSidePanel();
+      else if (!document.getElementById("rpg-dialog").classList.contains("hidden") || preferPanel()) renderSidePanel();
     }
   }
 
@@ -310,6 +339,23 @@
         else state.writerFilters.add(w.id);
         updateMarkers();
       };
+      wrap.appendChild(btn);
+    });
+  }
+
+  function renderWriterStrip() {
+    const wrap = document.getElementById("writer-strip");
+    if (!wrap) return;
+    const L10N = t();
+    wrap.innerHTML = "";
+    wrap.setAttribute("aria-label", L10N.writerStrip);
+    state.writers.forEach((w) => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "writer-avatar";
+      btn.setAttribute("aria-label", loc(w.name));
+      btn.innerHTML = portrait(w.id, "chip-px") + "<span>" + esc(loc(w.name)) + "</span>";
+      btn.onclick = () => openStatus(w.id);
       wrap.appendChild(btn);
     });
   }
@@ -400,9 +446,9 @@
     const mk = markerById.get(r.id);
     if (mk && map) {
       map.setView([r.lat, r.lng], Math.max(map.getZoom(), 16), { animate: false });
-      if (isMobile()) renderSidePanel();
+      if (preferPanel()) renderSidePanel();
       else mk.openPopup();
-    } else if (isMobile()) {
+    } else if (preferPanel()) {
       renderSidePanel();
     }
     renderLists();
@@ -425,8 +471,13 @@
       backdrop.hidden = false;
       backdrop.classList.remove("hidden");
       document.body.classList.add("detail-open");
+    } else {
+      backdrop.classList.add("hidden");
+      backdrop.hidden = true;
+      document.body.classList.remove("detail-open");
     }
     bindCard(panel);
+    armDetailGuard();
   }
 
   function closeDetailView() {
@@ -449,7 +500,7 @@
     const r = state.byId.get(id);
     if (m && r) m.setIcon(buildPinIcon(r));
     if (state.selectedId === id) {
-      if (isMobile()) renderSidePanel();
+      if (preferPanel()) renderSidePanel();
       else {
         const mk = markerById.get(id);
         if (mk && mk.getPopup() && mk.getPopup().isOpen()) {
@@ -519,19 +570,18 @@
     state.statusWriter = id;
     const L10N = t();
     const spots = state.data.filter((r) => (r.visits || []).some((v) => v.writer_id === id));
+    const works = (w.works && (w.works[currentLang()] || w.works.ja)) || [];
+    const life = [w.birth, w.death].filter(Boolean).join(" – ");
     document.getElementById("status-body").innerHTML =
       '<div class="status-hero">' + portrait(id) +
         "<div><div class=\"status-hero-name\">" + esc(loc(w.name)) + "</div>" +
-        '<div class="status-hero-meta">' + esc(w.reading || "") + "</div></div></div>" +
-      '<dl class="status-basic">' +
-        '<div class="status-basic-row"><dt>' + esc(L10N.statusBirth) + "</dt><dd>" + esc(w.birth || "") + "</dd></div>" +
-        '<div class="status-basic-row"><dt>' + esc(L10N.statusDeath) + "</dt><dd>" + esc(w.death || "") + "</dd></div>" +
-        '<div class="status-basic-row"><dt>' + esc(L10N.statusReading) + "</dt><dd>" + esc(w.reading || "") + "</dd></div>" +
-      "</dl>" +
-      (w.portrait_note ? '<div class="dialog-note" style="margin-top:8px">' + esc(loc(w.portrait_note)) + "</div>" : "") +
-      '<div class="dialog-section-label" style="margin-top:10px">' + esc(L10N.statusSpots) + "</div>" +
+        '<div class="status-hero-meta">' + esc(w.reading || "") + (life ? " · " + esc(life) : "") + "</div></div></div>" +
+      (w.bio ? '<div class="dialog-section-label">' + esc(L10N.statusBio) + '</div><p class="status-bio">' + esc(loc(w.bio)) + "</p>" : "") +
+      (works.length ? '<div class="dialog-section-label">' + esc(L10N.statusWorks) + '</div><ul class="status-works">' + works.map((title) => "<li>" + esc(title) + "</li>").join("") + "</ul>" : "") +
+      (w.portrait_note ? '<div class="dialog-note">' + esc(loc(w.portrait_note)) + "</div>" : "") +
+      '<div class="dialog-section-label">' + esc(L10N.statusSpots) + "</div>" +
       spots.map((r) => '<button type="button" class="status-shop" data-home-id="' + esc(r.id) + '">' + esc(r.name) + "</button>").join("") +
-      '<div class="dialog-section-label" style="margin-top:10px">' + esc(L10N.sourcesLabel) + "</div>" +
+      '<div class="dialog-section-label">' + esc(L10N.sourcesLabel) + "</div>" +
       sourceHtml(w.sources);
     const drawer = document.getElementById("status-drawer");
     const backdrop = document.getElementById("status-backdrop");
@@ -665,7 +715,10 @@
     document.getElementById("filter-backdrop").addEventListener("click", () => setFiltersOpen(false));
     document.getElementById("close-status").addEventListener("click", closeStatus);
     document.getElementById("status-backdrop").addEventListener("click", closeStatus);
-    document.getElementById("dialog-backdrop").addEventListener("click", closeDetailView);
+    document.getElementById("dialog-backdrop").addEventListener("click", () => {
+      if (detailGuarded()) return;
+      closeDetailView();
+    });
     document.getElementById("legend-toggle").addEventListener("click", () => {
       const box = document.getElementById("map-legend");
       const collapsed = !box.classList.contains("collapsed");
@@ -678,10 +731,21 @@
 
     const input = document.getElementById("search-input");
     const clear = document.getElementById("search-clear");
+    const focusSearch = () => {
+      if (!map || !(state.searchQuery || "").trim() || !state.filtered.length) return;
+      if (state.filtered.length === 1) {
+        const r = state.filtered[0];
+        map.setView([r.lat, r.lng], Math.max(map.getZoom(), 15), { animate: false });
+        return;
+      }
+      const bounds = L.latLngBounds(state.filtered.map((r) => [r.lat, r.lng]));
+      if (bounds.isValid()) map.fitBounds(bounds.pad(0.25), { animate: false, maxZoom: 15 });
+    };
     const applySearch = () => {
       state.searchQuery = input.value || "";
       clear.hidden = !input.value;
       updateMarkers();
+      focusSearch();
     };
     input.addEventListener("compositionstart", () => { searchComposing = true; });
     input.addEventListener("compositionend", () => {
@@ -706,7 +770,7 @@
     window.addEventListener("resize", () => {
       if (!isMobile()) setFiltersOpen(false);
       if (map) map.invalidateSize();
-      if (state.selectedId && isMobile()) renderSidePanel();
+      if (state.selectedId && preferPanel()) renderSidePanel();
     });
   }
 
