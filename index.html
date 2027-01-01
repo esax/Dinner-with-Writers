@@ -11,14 +11,11 @@
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
   <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" />
   <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css" />
-  <link rel="stylesheet" href="css/style.css?v=20270101-4" />
+  <link rel="stylesheet" href="css/style.css?v=20270101-11" />
 </head>
 <body>
   <div id="splash" class="splash" role="dialog" aria-modal="true" aria-labelledby="splash-title">
-    <picture class="splash-bg-picture">
-      <source media="(max-width: 768px)" srcset="assets/splash_bg_mobile.jpg" width="720" height="1280" />
-      <img id="splash-bg" class="splash-bg" src="assets/splash_bg_pc.jpg" alt="" width="1280" height="720" draggable="false" />
-    </picture>
+    <canvas id="splash-scene" class="splash-scene" width="180" height="320" aria-hidden="true"></canvas>
     <div class="splash-ui">
       <div class="splash-lang" role="group" aria-label="Language">
         <button type="button" class="splash-lang-btn active" data-lang="ja" aria-pressed="true" aria-label="日本語">日</button>
@@ -187,7 +184,8 @@
     })();
   </script>
   <script src="js/portraits.js?v=20270101-10"></script>
-  <script src="js/splash.js?v=20270101-10"></script>
+  <script src="js/splash-scene.js?v=20270101-14"></script>
+  <script src="js/splash.js?v=20270101-11"></script>
   <script src="js/app.js?v=20270101-10"></script>
 </body>
 </html>
