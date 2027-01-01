@@ -42,6 +42,7 @@
   let H = 320;
   let u = 3;
   let g = 1;
+  let coarseW = 180;
   let raf = 0;
   let start = 0;
   let paused = false;
@@ -53,6 +54,7 @@
     const coarse = Math.max(2, Math.round(Math.min(cssW / 120, cssH / 200)));
     u = Math.max(1, coarse / 2);
     g = coarse / u;
+    coarseW = Math.ceil(cssW / coarse);
     W = Math.ceil(cssW / u);
     H = Math.ceil(cssH / u);
     canvas.width = W;
@@ -107,20 +109,17 @@
     const top = seatY - 20 * s + drop;
     const headTop = seatY - 18 * s + drop;
     const headH = 7 * s - shorter;
-    // Same head outline, seen from behind, with scalp showing through thin hair.
-    px(cx - 5 * s, headTop, 10 * s, headH, C.skin);
-    px(cx - 3 * s, top, 6 * s, 3 * s, C.skin);
-    // Sides and nape stay covered. The crown is thin, with scalp showing through.
-    px(cx - 5 * s, headTop, 2 * s, headH, C.hair);
-    px(cx + 3 * s, headTop, 2 * s, headH, C.hair);
-    px(cx - 4 * s, headTop + headH - 2 * s, 8 * s, 2 * s, C.hair);
-    px(cx - 3 * s, top, 2 * s, 3 * s, C.hair);
-    px(cx + s, top, 2 * s, 3 * s, C.hair);
-    px(cx - s, top + s, 2 * s, s, C.hair);
-    px(cx - 3 * s, headTop + s, 2 * s, s, C.hair);
-    px(cx + s, headTop + s, 2 * s, s, C.hair);
-    px(cx - 2 * s, headTop + 2 * s, s, s, C.hair);
-    px(cx + s, headTop + 3 * s, s, s, C.hair);
+    // Back of the head. Hair covers the sides and nape. The crown is thin,
+    // with a few scalp gaps between combed-over strands, not a face.
+    px(cx - 5 * s, headTop, 10 * s, headH, C.hair);
+    px(cx - 3 * s, top, 6 * s, 3 * s, C.hair);
+    px(cx - 2 * s, top, s, s, C.skin);
+    px(cx + s, top + s, s, s, C.skin);
+    px(cx - s, top + 2 * s, 2 * s, s, C.skin);
+    px(cx - 3 * s, headTop, s, s, C.skin);
+    px(cx + 2 * s, headTop + s, s, s, C.skin);
+    px(cx - s, headTop + s, s, s, C.hair);
+    px(cx + s, headTop, 2 * s, s, C.hair);
   }
 
   function drawWriter(cx, seatY, s, headUp, hand, writing, brushX, brushY) {
@@ -177,7 +176,7 @@
     px(winX + winW - gp(16), winY + gp(6), gp(10), gp(5), C.leaf);
 
     const ledge = winY + winH - gp(8);
-    const catS = Math.max(1, Math.round(W / 72));
+    const catS = Math.max(g, Math.round(coarseW / 72) * g);
     // Head faces right. Hidden, the head stays behind the left window frame.
     const catY = ledge - 7 * catS;
     const hiddenX = winX - 18 * catS;
@@ -206,12 +205,11 @@
     const col = Math.max(gp(16), Math.round(W / 5));
     for (let x = 0; x < W; x += col) px(x, floorY, Math.max(1, Math.round(g)), H - floorY, C.tatamiAlt);
 
-    let s = Math.max(2, Math.round(W / 78));
-    let deskW = 46 * s;
-    while (s > 2 && deskW + 18 * s > W - 4) {
-      s -= 1;
-      deskW = 46 * s;
-    }
+    // Fit on the previous coarse grid, then scale up so on-screen size stays the same.
+    let s0 = Math.max(2, Math.round(coarseW / 78));
+    while (s0 > 2 && 46 * s0 + 18 * s0 > coarseW - 4) s0 -= 1;
+    const s = s0 * g;
+    const deskW = 46 * s;
     const deskX = Math.round((W - deskW) / 2) - 2 * s;
     const deskY = floorY - 12 * s;
     const topH = 6 * s;
