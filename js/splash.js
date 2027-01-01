@@ -27,6 +27,7 @@
       btn.setAttribute("aria-pressed", on ? "true" : "false");
     });
     document.documentElement.lang = lang;
+    if (pack && pack.title) document.title = pack.title + " — Dinner with Writers";
     window.DW_SPLASH_LANG = lang;
     if (window.DW_applyI18n) window.DW_applyI18n(lang);
   }

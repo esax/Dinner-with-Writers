@@ -1,4 +1,4 @@
-/* UI strings. Site title stays 「文豪の食卓」 in every language. */
+/* UI strings. Japanese title is 「文豪の食卓」. Chinese titles are 「文豪的餐桌」. */
 window.DW_I18N = {
   ja: {
     title: "文豪の食卓",
@@ -88,8 +88,8 @@ window.DW_I18N = {
     }
   },
   "zh-Hans": {
-    title: "文豪の食卓",
-    splashTitle: "文豪の食卓",
+    title: "文豪的餐桌",
+    splashTitle: "文豪的餐桌",
     splashSub: "Dinner with Writers",
     splashEnter: "▶ 打开地图",
     splashList: "TOP",
@@ -175,8 +175,8 @@ window.DW_I18N = {
     }
   },
   "zh-Hant": {
-    title: "文豪の食卓",
-    splashTitle: "文豪の食卓",
+    title: "文豪的餐桌",
+    splashTitle: "文豪的餐桌",
     splashSub: "Dinner with Writers",
     splashEnter: "▶ 打開地圖",
     splashList: "TOP",
