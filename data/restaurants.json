@@ -350,5 +350,358 @@
     "tabelog_url": "https://tabelog.com/tokyo/A1310/A131003/13006555/",
     "tabelog_rating": 3.71,
     "tabelog_rating_date": "2027-01-01"
+  },
+  {
+    "id": "donzoko-shinjuku",
+    "name": "どん底",
+    "reading": "どんぞこ",
+    "address": "東京都新宿区新宿3-10-2",
+    "area": "東京・新宿区",
+    "lat": 35.691174,
+    "lng": 139.706223,
+    "geo_source": "国土地理院 住所検索",
+    "category": "cafe",
+    "status": "open",
+    "note": {
+      "ja": "新宿三丁目の酒場。公式サイトが住所と営業時間を掲載している。食べログも営業中の店舗として同じ住所を記す。",
+      "zh-Hans": "新宿三丁目的酒馆。官网刊有地址和营业时间。食べログ也把该店记为营业中，并刊有同一地址。",
+      "zh-Hant": "新宿三丁目的酒館。官網刊有地址和營業時間。食べログ也把該店記為營業中，並刊有同一地址。"
+    },
+    "sources": [
+      {
+        "title": "どん底 公式サイト",
+        "url": "http://www.donzoko.co.jp/"
+      },
+      {
+        "title": "どん底 about us",
+        "url": "http://www.donzoko.co.jp/prop/about.html"
+      },
+      {
+        "title": "食べログ「どん底」",
+        "url": "https://tabelog.com/tokyo/A1304/A130401/13006803/"
+      }
+    ],
+    "official_url": "http://www.donzoko.co.jp/",
+    "tabelog_url": "https://tabelog.com/tokyo/A1304/A130401/13006803/",
+    "tabelog_rating": 3.49,
+    "tabelog_rating_date": "2027-01-01"
+  },
+  {
+    "id": "asanoya-tabata",
+    "name": "そば処 浅野屋",
+    "reading": "あさのや",
+    "address": "東京都北区田端6-4-1",
+    "area": "東京・北区",
+    "lat": 35.738773,
+    "lng": 139.757736,
+    "geo_source": "国土地理院 住所検索",
+    "category": "noodles",
+    "status": "open",
+    "note": {
+      "ja": "田端のそば店。産経新聞の記事（2025年5月）が住所・営業時間・定休日を記している。公式サイトは確認できなかった。田端には東田端1-7-7の別の「浅野屋」もある。芥川の話が出るのは田端6-4-1のそば処浅野屋。",
+      "zh-Hans": "田端的荞麦店。产经新闻的报道（2025年5月）记有地址、营业时间和休息日。没有找到官网。田端另有一家位于东田端1-7-7的“浅野屋”。与芥川相关的是田端6-4-1的そば処浅野屋。",
+      "zh-Hant": "田端的蕎麥店。產經新聞的報導（2025年5月）記有地址、營業時間和休息日。沒有找到官網。田端另有一家位於東田端1-7-7的「浅野屋」。與芥川相關的是田端6-4-1的そば処浅野屋。"
+    },
+    "sources": [
+      {
+        "title": "産経新聞「芥川龍之介が贔屓にした田端 浅野屋」2025年5月25日",
+        "url": "https://www.sankei.com/article/20250525-N2GTECIW3JDX3OLFZ2I4LMJXMQ/"
+      },
+      {
+        "title": "食べログ「そば処 浅野屋」",
+        "url": "https://tabelog.com/tokyo/A1323/A132301/13074018/"
+      }
+    ],
+    "official_url": null,
+    "tabelog_url": "https://tabelog.com/tokyo/A1323/A132301/13074018/",
+    "tabelog_rating": 3.3,
+    "tabelog_rating_date": "2027-01-01"
+  },
+  {
+    "id": "izuei-ueno",
+    "name": "鰻割烹 伊豆栄 本店",
+    "reading": "いずえい",
+    "address": "東京都台東区上野2-12-22",
+    "area": "東京・台東区",
+    "lat": 35.709732,
+    "lng": 139.772751,
+    "geo_source": "国土地理院 住所検索",
+    "category": "japanese",
+    "status": "open",
+    "note": {
+      "ja": "上野のうなぎ店。公式の店舗案内は本店を台東区上野2-12-22、年中無休と記す。",
+      "zh-Hans": "上野的鳗鱼店。官方店铺介绍把本店记为台东区上野2-12-22，并写全年无休。",
+      "zh-Hant": "上野的鰻魚店。官方店鋪介紹把本店記為台東區上野2-12-22，並寫全年無休。"
+    },
+    "sources": [
+      {
+        "title": "伊豆榮 店舗のご案内",
+        "url": "https://izuei.co.jp/shop/"
+      },
+      {
+        "title": "伊豆榮を味わう",
+        "url": "https://izuei.co.jp/ajiwau/"
+      }
+    ],
+    "official_url": "https://izuei.co.jp/",
+    "tabelog_url": "https://tabelog.com/tokyo/A1311/A131101/13003586/",
+    "tabelog_rating": 3.48,
+    "tabelog_rating_date": "2027-01-01"
+  },
+  {
+    "id": "rengyokuan-ueno",
+    "name": "蓮玉庵",
+    "reading": "れんぎょくあん",
+    "address": "東京都台東区上野2-8-7",
+    "area": "東京・台東区",
+    "lat": 35.709354,
+    "lng": 139.772629,
+    "geo_source": "国土地理院 住所検索",
+    "category": "noodles",
+    "status": "open",
+    "note": {
+      "ja": "上野のそば店。食べログは住所を台東区上野2-8-7と記し、営業中の店舗として扱う。公式の単独サイトは確認できなかった。Wikipediaは、1954年に現在の仲町通りへ移ったと記す。一葉や『雁』の時代の店は、いまの場所とは違う。",
+      "zh-Hans": "上野的荞麦店。食べログ把地址记为台东区上野2-8-7，并作为营业中的店铺。没有找到独立官网。Wikipedia记载该店于1954年迁到现在的仲町通。一叶和《雁》时代的店铺与现在的位置不同。",
+      "zh-Hant": "上野的蕎麥店。食べログ把地址記為台東區上野2-8-7，並作為營業中的店鋪。沒有找到獨立官網。Wikipedia記載該店於1954年遷到現在的仲町通。一葉和《雁》時代的店鋪與現在的位置不同。"
+    },
+    "sources": [
+      {
+        "title": "食べログ「蓮玉庵」",
+        "url": "https://tabelog.com/tokyo/A1311/A131101/13016768/"
+      },
+      {
+        "title": "Wikipedia「蓮玉庵」",
+        "url": "https://ja.wikipedia.org/wiki/%E8%93%AE%E7%8E%89%E5%BA%B5"
+      }
+    ],
+    "official_url": null,
+    "tabelog_url": "https://tabelog.com/tokyo/A1311/A131101/13016768/",
+    "tabelog_rating": 3.45,
+    "tabelog_rating_date": "2027-01-01"
+  },
+  {
+    "id": "botan-kanda",
+    "name": "鳥すきやき ぼたん",
+    "reading": "ぼたん",
+    "address": "東京都千代田区神田須田町1-15",
+    "area": "東京・千代田区",
+    "lat": 35.696365,
+    "lng": 139.768738,
+    "geo_source": "国土地理院 住所検索（神田須田町一丁目１５番。号までの座標は得られなかった）",
+    "geo_precision": "block",
+    "category": "japanese",
+    "status": "open",
+    "note": {
+      "ja": "神田の鳥すき焼き店。公式サイトが住所と営業を掲載している。座標は番地までの代表点。",
+      "zh-Hans": "神田的鸡肉寿喜烧店。官网刊有地址和营业信息。坐标是街区代表点。",
+      "zh-Hant": "神田的雞肉壽喜燒店。官網刊有地址和營業資訊。座標是街區代表點。"
+    },
+    "sources": [
+      {
+        "title": "ぼたん 公式サイト",
+        "url": "https://kandabotan.com/"
+      },
+      {
+        "title": "食べログ「ぼたん」",
+        "url": "https://tabelog.com/tokyo/A1310/A131002/13000336/"
+      }
+    ],
+    "official_url": "https://kandabotan.com/",
+    "tabelog_url": "https://tabelog.com/tokyo/A1310/A131002/13000336/",
+    "tabelog_rating": 3.67,
+    "tabelog_rating_date": "2027-01-01"
+  },
+  {
+    "id": "takemura-kanda",
+    "name": "竹むら",
+    "reading": "たけむら",
+    "address": "東京都千代田区神田須田町1-19",
+    "area": "東京・千代田区",
+    "lat": 35.696804,
+    "lng": 139.768936,
+    "geo_source": "国土地理院 住所検索（神田須田町一丁目１９番。号までの座標は得られなかった）",
+    "geo_precision": "block",
+    "category": "other",
+    "status": "open",
+    "note": {
+      "ja": "神田の甘味処。千代田区の観光サイトと食べログが住所を神田須田町1-19と記す。出発点の記事は1-15としていたが、店舗資料は1-19。公式の単独サイトは確認できなかった。座標は番地までの代表点。",
+      "zh-Hans": "神田的甜品店。千代田区观光网站和食べログ把地址记为神田须田町1-19。出发清单写作1-15，但店铺资料是1-19。没有找到独立官网。坐标是街区代表点。",
+      "zh-Hant": "神田的甜品店。千代田區觀光網站和食べログ把地址記為神田須田町1-19。出發清單寫作1-15，但店鋪資料是1-19。沒有找到獨立官網。座標是街區代表點。"
+    },
+    "sources": [
+      {
+        "title": "Visit Chiyoda「竹むら」",
+        "url": "https://visit-chiyoda.tokyo/app/spot/detail/360"
+      },
+      {
+        "title": "食べログ「竹むら」",
+        "url": "https://tabelog.com/tokyo/A1310/A131002/13000342/"
+      }
+    ],
+    "official_url": null,
+    "tabelog_url": "https://tabelog.com/tokyo/A1310/A131002/13000342/",
+    "tabelog_rating": 3.77,
+    "tabelog_rating_date": "2027-01-01"
+  },
+  {
+    "id": "matsuya-kanda",
+    "name": "神田まつや 本店",
+    "reading": "かんだまつや",
+    "address": "東京都千代田区神田須田町1-13",
+    "area": "東京・千代田区",
+    "lat": 35.696186,
+    "lng": 139.768829,
+    "geo_source": "国土地理院 住所検索",
+    "category": "noodles",
+    "status": "open",
+    "note": {
+      "ja": "神田のそば店。公式サイトと食べログが住所を神田須田町1-13と記す。食べログの営業時間は月〜金。",
+      "zh-Hans": "神田的荞麦店。官网和食べログ把地址记为神田须田町1-13。食べログ的营业时间是周一至周五。",
+      "zh-Hant": "神田的蕎麥店。官網和食べログ把地址記為神田須田町1-13。食べログ的營業時間是週一至週五。"
+    },
+    "sources": [
+      {
+        "title": "神田まつや ごあいさつ",
+        "url": "http://www.kanda-matsuya.jp/q/p01.htm"
+      },
+      {
+        "title": "食べログ「神田まつや 本店」",
+        "url": "https://tabelog.com/tokyo/A1310/A131002/13000340/"
+      }
+    ],
+    "official_url": "http://www.kanda-matsuya.jp/",
+    "tabelog_url": "https://tabelog.com/tokyo/A1310/A131002/13000340/",
+    "tabelog_rating": 3.65,
+    "tabelog_rating_date": "2027-01-01"
+  },
+  {
+    "id": "hachimaki-jinbocho",
+    "name": "天麩羅 はちまき",
+    "reading": "はちまき",
+    "address": "東京都千代田区神田神保町1-19",
+    "area": "東京・千代田区",
+    "lat": 35.695263,
+    "lng": 139.760468,
+    "geo_source": "国土地理院 住所検索（神田神保町一丁目１９番。号までの座標は得られなかった）",
+    "geo_precision": "block",
+    "category": "japanese",
+    "status": "open",
+    "note": {
+      "ja": "神保町の天ぷら店。公式サイトが住所と営業時間を掲載している。座標は番地までの代表点。",
+      "zh-Hans": "神保町的天妇罗店。官网刊有地址和营业时间。坐标是街区代表点。",
+      "zh-Hant": "神保町的天婦羅店。官網刊有地址和營業時間。座標是街區代表點。"
+    },
+    "sources": [
+      {
+        "title": "はちまき 公式サイト",
+        "url": "https://hachimaki.jp/"
+      },
+      {
+        "title": "はちまきの歴史",
+        "url": "https://hachimaki.jp/history/"
+      }
+    ],
+    "official_url": "https://hachimaki.jp/",
+    "tabelog_url": "https://tabelog.com/tokyo/A1310/A131003/13022740/",
+    "tabelog_rating": 3.49,
+    "tabelog_rating_date": "2027-01-01"
+  },
+  {
+    "id": "wakaba-yotsuya",
+    "name": "たいやき わかば",
+    "reading": "わかば",
+    "address": "東京都新宿区若葉1-10",
+    "area": "東京・新宿区",
+    "lat": 35.685741,
+    "lng": 139.726562,
+    "geo_source": "国土地理院 住所検索",
+    "category": "other",
+    "status": "open",
+    "note": {
+      "ja": "四谷のたい焼き店。公式サイトが住所と営業を掲載している。2026年12月時点の公式は、水曜・日曜定休。",
+      "zh-Hans": "四谷的鲷鱼烧店。官网刊有地址和营业信息。截至2026年12月，官网写周三、周日休息。",
+      "zh-Hant": "四谷的鯛魚燒店。官網刊有地址和營業資訊。截至2026年12月，官網寫週三、週日休息。"
+    },
+    "sources": [
+      {
+        "title": "たいやき わかば 公式サイト",
+        "url": "http://www.246.ne.jp/~i-ozawa/"
+      },
+      {
+        "title": "食べログ「たいやき わかば」",
+        "url": "https://tabelog.com/tokyo/A1309/A130902/13000848/"
+      }
+    ],
+    "official_url": "http://www.246.ne.jp/~i-ozawa/",
+    "tabelog_url": "https://tabelog.com/tokyo/A1309/A130902/13000848/",
+    "tabelog_rating": 3.79,
+    "tabelog_rating_date": "2027-01-01"
+  },
+  {
+    "id": "paulista-ginza",
+    "name": "カフェーパウリスタ 銀座本店",
+    "reading": "ぱうりすた",
+    "address": "東京都中央区銀座8-9-16 長崎センタービル",
+    "area": "東京・中央区",
+    "lat": 35.668091,
+    "lng": 139.761932,
+    "geo_source": "国土地理院 住所検索",
+    "category": "cafe",
+    "status": "open",
+    "note": {
+      "ja": "銀座の喫茶店。公式サイトは銀座8-9 長崎センタービルと記し、食べログは銀座8-9-16とする。1911年の旧店舗は関東大震災で失われ、いまの店は1970年に再開した店舗である。",
+      "zh-Hans": "银座的咖啡馆。官网记为银座8-9 长崎中心大厦，食べログ记为银座8-9-16。1911年的旧店毁于关东大地震，现在的店是1970年重新开业的店铺。",
+      "zh-Hant": "銀座的咖啡館。官網記為銀座8-9 長崎中心大廈，食べログ記為銀座8-9-16。1911年的舊店毀於關東大地震，現在的店是1970年重新開業的店鋪。"
+    },
+    "sources": [
+      {
+        "title": "カフェーパウリスタ 公式サイト",
+        "url": "https://www.paulista.co.jp/brands/"
+      },
+      {
+        "title": "食べログ「カフェーパウリスタ」",
+        "url": "https://tabelog.com/tokyo/A1301/A130103/13002648/"
+      }
+    ],
+    "official_url": "https://www.paulista.co.jp/",
+    "tabelog_url": "https://tabelog.com/tokyo/A1301/A130103/13002648/",
+    "tabelog_rating": 3.73,
+    "tabelog_rating_date": "2027-01-01"
+  },
+  {
+    "id": "yamanoue-hotel",
+    "name": "山の上ホテル",
+    "reading": "やまのうえほてる",
+    "address": "東京都千代田区神田駿河台1-1",
+    "area": "東京・千代田区",
+    "lat": 35.697712,
+    "lng": 139.761398,
+    "geo_source": "国土地理院 住所検索",
+    "category": "western",
+    "status": "closed",
+    "closed": "2024-02",
+    "note": {
+      "ja": "御茶ノ水のホテル。公式サイトは現在休館と記す。食べログは2024年2月13日からの休館を記し、掲載を保留している。2027年8月20日に「山の上ホテル 東京」として再開する予定、と竹中工務店とPlan・Do・Seeが発表している。いまは泊まれない。",
+      "zh-Hans": "御茶水的酒店。官网写明现在休馆。食べログ记载自2024年2月13日起休馆，并暂停刊载评分。竹中工务店与Plan・Do・See宣布，计划于2027年8月20日以“山の上ホテル 東京”重新开业。现在不能住宿。",
+      "zh-Hant": "御茶水的酒店。官網寫明現在休館。食べログ記載自2024年2月13日起休館，並暫停刊載評分。竹中工務店與Plan・Do・See宣布，計劃於2027年8月20日以「山の上ホテル 東京」重新開業。現在不能住宿。"
+    },
+    "sources": [
+      {
+        "title": "山の上ホテル 公式サイト（休館の案内）",
+        "url": "https://www.yamanoue-hotel.co.jp/"
+      },
+      {
+        "title": "食べログ「山の上ホテル」（掲載保留）",
+        "url": "https://tabelog.com/tokyo/A1310/A131002/13094001/"
+      },
+      {
+        "title": "竹中工務店「山の上ホテル 東京、2027年8月20日に開業」",
+        "url": "https://www.takenaka.co.jp/news/2026/12/07/"
+      }
+    ],
+    "official_url": "https://www.yamanoue-hotel.co.jp/",
+    "tabelog_url": "https://tabelog.com/tokyo/A1310/A131002/13094001/",
+    "tabelog_rating": null,
+    "tabelog_rating_date": "2027-01-01"
   }
 ]

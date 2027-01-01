@@ -634,6 +634,7 @@
     document.documentElement.lang = state.lang;
     if (window.DW_saveLang) window.DW_saveLang(state.lang);
     document.getElementById("ui-title").textContent = L10N.title;
+    document.title = L10N.title + " — Dinner with Writers";
     document.getElementById("ui-subtitle").textContent = L10N.subtitle;
     document.getElementById("ui-stat-writers").textContent = L10N.statWriters;
     document.getElementById("ui-stat-spots").textContent = L10N.statSpots;
