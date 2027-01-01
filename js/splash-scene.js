@@ -41,6 +41,7 @@
   let W = 180;
   let H = 320;
   let u = 3;
+  let g = 1;
   let raf = 0;
   let start = 0;
   let paused = false;
@@ -48,12 +49,19 @@
   function fit() {
     const cssW = Math.max(1, canvas.clientWidth || window.innerWidth);
     const cssH = Math.max(1, canvas.clientHeight || window.innerHeight);
-    u = Math.max(2, Math.round(Math.min(cssW / 120, cssH / 200)));
+    // Same scene scale as before, drawn on a grid about twice as fine.
+    const coarse = Math.max(2, Math.round(Math.min(cssW / 120, cssH / 200)));
+    u = Math.max(1, coarse / 2);
+    g = coarse / u;
     W = Math.ceil(cssW / u);
     H = Math.ceil(cssH / u);
     canvas.width = W;
     canvas.height = H;
     ctx.imageSmoothingEnabled = false;
+  }
+
+  function gp(n) {
+    return n * g;
   }
 
   function px(x, y, w, h, color) {
@@ -95,6 +103,26 @@
     px(x + 10 * s, y + 8 * s, 2 * s, 2 * s, black);
   }
 
+  function drawHair(cx, seatY, s, drop, shorter) {
+    const top = seatY - 20 * s + drop;
+    const headTop = seatY - 18 * s + drop;
+    const headH = 7 * s - shorter;
+    // Same head outline, seen from behind, with scalp showing through thin hair.
+    px(cx - 5 * s, headTop, 10 * s, headH, C.skin);
+    px(cx - 3 * s, top, 6 * s, 3 * s, C.skin);
+    // Sides and nape stay covered. The crown is thin, with scalp showing through.
+    px(cx - 5 * s, headTop, 2 * s, headH, C.hair);
+    px(cx + 3 * s, headTop, 2 * s, headH, C.hair);
+    px(cx - 4 * s, headTop + headH - 2 * s, 8 * s, 2 * s, C.hair);
+    px(cx - 3 * s, top, 2 * s, 3 * s, C.hair);
+    px(cx + s, top, 2 * s, 3 * s, C.hair);
+    px(cx - s, top + s, 2 * s, s, C.hair);
+    px(cx - 3 * s, headTop + s, 2 * s, s, C.hair);
+    px(cx + s, headTop + s, 2 * s, s, C.hair);
+    px(cx - 2 * s, headTop + 2 * s, s, s, C.hair);
+    px(cx + s, headTop + 3 * s, s, s, C.hair);
+  }
+
   function drawWriter(cx, seatY, s, headUp, hand, writing, brushX, brushY) {
     const tilt = Math.max(0, Math.min(1, headUp));
     // Writing stays hunched. Looking up straightens the shoulders by one pixel.
@@ -105,8 +133,7 @@
 
     px(cx - 6 * s, seatY - 12 * s - lift, 12 * s, 12 * s + lift, C.kimono);
     px(cx - 4 * s, seatY - 10 * s - lift, 8 * s, 8 * s, C.kimonoDark);
-    px(cx - 5 * s, seatY - 18 * s + drop, 10 * s, 7 * s - shorter, C.hair);
-    px(cx - 3 * s, seatY - 20 * s + drop, 6 * s, 3 * s, C.hair);
+    drawHair(cx, seatY, s, drop, shorter);
     px(cx - 8 * s, seatY - 8 * s - lift, 4 * s, 2 * s, C.kimono);
 
     const swing = writing ? Math.round(Math.sin(hand * 7.2) * s) : 0;
@@ -143,13 +170,13 @@
     const winX = Math.round((W - winW) / 2);
     const winY = Math.round(H * 0.28);
 
-    px(0, floorY - 2, W, 2, C.wallShade);
+    px(0, floorY - gp(2), W, gp(2), C.wallShade);
     px(winX, winY, winW, winH, C.sky);
-    px(winX + 3, winY + 4, 8, 5, C.leaf);
-    px(winX + 10, winY + 3, 6, 4, C.leafDark);
-    px(winX + winW - 16, winY + 6, 10, 5, C.leaf);
+    px(winX + gp(3), winY + gp(4), gp(8), gp(5), C.leaf);
+    px(winX + gp(10), winY + gp(3), gp(6), gp(4), C.leafDark);
+    px(winX + winW - gp(16), winY + gp(6), gp(10), gp(5), C.leaf);
 
-    const ledge = winY + winH - 8;
+    const ledge = winY + winH - gp(8);
     const catS = Math.max(1, Math.round(W / 72));
     // Head faces right. Hidden, the head stays behind the left window frame.
     const catY = ledge - 7 * catS;
@@ -163,21 +190,21 @@
     drawCat(catX, catY, catS);
     ctx.restore();
 
-    px(winX, ledge, winW, 8, C.wallOut);
-    px(winX, ledge, winW, 2, C.wallTop);
+    px(winX, ledge, winW, gp(8), C.wallOut);
+    px(winX, ledge, winW, gp(2), C.wallTop);
 
-    px(winX - 2, winY - 2, winW + 4, 2, C.woodDark);
-    px(winX - 2, winY + winH, winW + 4, 2, C.woodDark);
-    px(winX - 2, winY, 2, winH, C.woodDark);
-    px(winX + winW, winY, 2, winH, C.woodDark);
-    for (let i = 1; i < 4; i++) px(winX + Math.round((winW / 4) * i), winY, 1, winH, C.wood);
-    px(winX, winY + Math.round(winH / 2), winW, 1, C.wood);
+    px(winX - gp(2), winY - gp(2), winW + gp(4), gp(2), C.woodDark);
+    px(winX - gp(2), winY + winH, winW + gp(4), gp(2), C.woodDark);
+    px(winX - gp(2), winY, gp(2), winH, C.woodDark);
+    px(winX + winW, winY, gp(2), winH, C.woodDark);
+    for (let i = 1; i < 4; i++) px(winX + Math.round((winW / 4) * i), winY, Math.max(1, Math.round(g)), winH, C.wood);
+    px(winX, winY + Math.round(winH / 2), winW, Math.max(1, Math.round(g)), C.wood);
 
     px(0, floorY, W, H - floorY, C.tatami);
-    const row = Math.max(8, Math.round(H * 0.035));
-    for (let y = floorY; y < H; y += row) px(0, y, W, 1, C.line);
-    const col = Math.max(16, Math.round(W / 5));
-    for (let x = 0; x < W; x += col) px(x, floorY, 1, H - floorY, C.tatamiAlt);
+    const row = Math.max(gp(8), Math.round(H * 0.035));
+    for (let y = floorY; y < H; y += row) px(0, y, W, Math.max(1, Math.round(g)), C.line);
+    const col = Math.max(gp(16), Math.round(W / 5));
+    for (let x = 0; x < W; x += col) px(x, floorY, Math.max(1, Math.round(g)), H - floorY, C.tatamiAlt);
 
     let s = Math.max(2, Math.round(W / 78));
     let deskW = 46 * s;
