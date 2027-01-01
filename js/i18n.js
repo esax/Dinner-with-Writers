@@ -58,7 +58,10 @@ window.DW_I18N = {
     statusBirth: "生年",
     statusDeath: "没年",
     statusReading: "読み",
+    statusBio: "略歴",
+    statusWorks: "代表作",
     statusSpots: "収録の店",
+    writerStrip: "文豪の一覧。押すと略歴が開きます。",
     lifeYears: "生涯",
     cuisines: {
       japanese: "日本料理・和食",
@@ -140,7 +143,10 @@ window.DW_I18N = {
     statusBirth: "出生",
     statusDeath: "去世",
     statusReading: "读音",
+    statusBio: "略历",
+    statusWorks: "代表作",
     statusSpots: "收录的店",
+    writerStrip: "文豪列表。点按可打开略历。",
     lifeYears: "生平",
     cuisines: {
       japanese: "日本料理・和食",
@@ -222,7 +228,10 @@ window.DW_I18N = {
     statusBirth: "出生",
     statusDeath: "辭世",
     statusReading: "讀音",
+    statusBio: "略歷",
+    statusWorks: "代表作",
     statusSpots: "收錄的店",
+    writerStrip: "文豪列表。點按可打開略歷。",
     lifeYears: "生平",
     cuisines: {
       japanese: "日本料理・和食",

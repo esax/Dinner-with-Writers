@@ -65,7 +65,7 @@
     return w ? loc(w.name) : id;
   }
   function portrait(id, cls) {
-    const html = PIX[id] || "";
+    const html = PIX[id] || PIX.default || "";
     return '<span class="px24-wrap ' + (cls || "") + '" role="img" aria-label="' + esc(writerName(id)) + '">' + html + "</span>";
   }
   function cuisineDot(cat) {
@@ -277,6 +277,7 @@
     const clusterRow = document.getElementById("lg-cluster-row");
     if (clusterRow) clusterRow.hidden = state.data.length < 2;
     renderWriterFilters();
+    renderWriterStrip();
     renderPrefectureSelect();
     renderLists();
     updateFavButtons();
@@ -310,6 +311,23 @@
         else state.writerFilters.add(w.id);
         updateMarkers();
       };
+      wrap.appendChild(btn);
+    });
+  }
+
+  function renderWriterStrip() {
+    const wrap = document.getElementById("writer-strip");
+    if (!wrap) return;
+    const L10N = t();
+    wrap.innerHTML = "";
+    wrap.setAttribute("aria-label", L10N.writerStrip);
+    state.writers.forEach((w) => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "writer-avatar";
+      btn.setAttribute("aria-label", loc(w.name));
+      btn.innerHTML = portrait(w.id, "chip-px") + "<span>" + esc(loc(w.name)) + "</span>";
+      btn.onclick = () => openStatus(w.id);
       wrap.appendChild(btn);
     });
   }
@@ -519,19 +537,18 @@
     state.statusWriter = id;
     const L10N = t();
     const spots = state.data.filter((r) => (r.visits || []).some((v) => v.writer_id === id));
+    const works = (w.works && (w.works[currentLang()] || w.works.ja)) || [];
+    const life = [w.birth, w.death].filter(Boolean).join(" – ");
     document.getElementById("status-body").innerHTML =
       '<div class="status-hero">' + portrait(id) +
         "<div><div class=\"status-hero-name\">" + esc(loc(w.name)) + "</div>" +
-        '<div class="status-hero-meta">' + esc(w.reading || "") + "</div></div></div>" +
-      '<dl class="status-basic">' +
-        '<div class="status-basic-row"><dt>' + esc(L10N.statusBirth) + "</dt><dd>" + esc(w.birth || "") + "</dd></div>" +
-        '<div class="status-basic-row"><dt>' + esc(L10N.statusDeath) + "</dt><dd>" + esc(w.death || "") + "</dd></div>" +
-        '<div class="status-basic-row"><dt>' + esc(L10N.statusReading) + "</dt><dd>" + esc(w.reading || "") + "</dd></div>" +
-      "</dl>" +
-      (w.portrait_note ? '<div class="dialog-note" style="margin-top:8px">' + esc(loc(w.portrait_note)) + "</div>" : "") +
-      '<div class="dialog-section-label" style="margin-top:10px">' + esc(L10N.statusSpots) + "</div>" +
+        '<div class="status-hero-meta">' + esc(w.reading || "") + (life ? " · " + esc(life) : "") + "</div></div></div>" +
+      (w.bio ? '<div class="dialog-section-label">' + esc(L10N.statusBio) + '</div><p class="status-bio">' + esc(loc(w.bio)) + "</p>" : "") +
+      (works.length ? '<div class="dialog-section-label">' + esc(L10N.statusWorks) + '</div><ul class="status-works">' + works.map((title) => "<li>" + esc(title) + "</li>").join("") + "</ul>" : "") +
+      (w.portrait_note ? '<div class="dialog-note">' + esc(loc(w.portrait_note)) + "</div>" : "") +
+      '<div class="dialog-section-label">' + esc(L10N.statusSpots) + "</div>" +
       spots.map((r) => '<button type="button" class="status-shop" data-home-id="' + esc(r.id) + '">' + esc(r.name) + "</button>").join("") +
-      '<div class="dialog-section-label" style="margin-top:10px">' + esc(L10N.sourcesLabel) + "</div>" +
+      '<div class="dialog-section-label">' + esc(L10N.sourcesLabel) + "</div>" +
       sourceHtml(w.sources);
     const drawer = document.getElementById("status-drawer");
     const backdrop = document.getElementById("status-backdrop");
