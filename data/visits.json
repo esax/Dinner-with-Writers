@@ -1,0 +1,566 @@
+[
+  {
+    "id": "kafu-daikokuya",
+    "writer_id": "kafu",
+    "restaurant_id": "daikokuya-ichikawa",
+    "period": {
+      "ja": "晩年",
+      "zh-Hans": "晚年",
+      "zh-Hant": "晚年"
+    },
+    "years": [
+      1959
+    ],
+    "year_note": {
+      "ja": "年の絞り込みに使う確認できた年は1959年。来店の始まりの年は、参照した資料では特定できなかった。",
+      "zh-Hans": "年份筛选所用、已能核对的年份是1959年。开始光顾的年份，在查阅的资料中未能确定。",
+      "zh-Hant": "年份篩選所用、已能核對的年份是1959年。開始光顧的年份，在查閱的資料中未能確定。"
+    },
+    "dish": {
+      "ja": "かつ丼。店ではのちに、並カツ丼・お新香・酒一合を「荷風セット」として出した。",
+      "zh-Hans": "炸猪排盖饭。店家后来把普通炸猪排盖饭、咸菜和一合酒称为“荷风套餐”。",
+      "zh-Hant": "炸豬排蓋飯。店家後來把普通炸豬排蓋飯、醬菜和一合酒稱為「荷風套餐」。"
+    },
+    "note": {
+      "ja": "日記『断腸亭日乗』では店名を「大黒屋」と記す。晩年には「正午 大黒屋」の記述が繰り返し現れる。",
+      "zh-Hans": "日记《断肠亭日乘》把店名写作“大黑屋”。晚年多次出现“正午 大黑屋”。",
+      "zh-Hant": "日記《斷腸亭日乘》把店名寫作「大黑屋」。晚年多次出現「正午 大黑屋」。"
+    },
+    "sources": [
+      {
+        "title": "永井荷風『断腸亭日乗』昭和34年3月",
+        "citation": "永井荷風『断腸亭日乗』昭和三十四年三月十五日〜十九日"
+      },
+      {
+        "title": "朝日新聞「永井荷風が愛したカツ丼」2014年5月22日",
+        "url": "https://www.asahi.com/articles/ASG594D1BG59UDCB009.html"
+      },
+      {
+        "title": "Wikipedia「永井荷風」",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B0%B8%E4%BA%95%E8%8D%B7%E9%A2%A8"
+      }
+    ]
+  },
+  {
+    "id": "akutagawa-funabashiya",
+    "writer_id": "akutagawa",
+    "restaurant_id": "funabashiya-kameido",
+    "period": {
+      "ja": "『本所両国』に記された来店",
+      "zh-Hans": "《本所两国》所记的到访",
+      "zh-Hant": "《本所兩國》所記的造訪"
+    },
+    "years": [
+      1927
+    ],
+    "dish": {
+      "ja": "くず餅",
+      "zh-Hans": "葛饼",
+      "zh-Hant": "葛餅"
+    },
+    "note": {
+      "ja": "随筆『本所両国』「天神様」に、船橋屋で葛餅を一盆ずつ食べたことが書かれている。中学生のころ体育の時間に店へ走ったという話は、店の側が伝えている逸話で、本人の文章としては確認していない。",
+      "zh-Hans": "随笔《本所两国》“天神样”写到在船桥屋各吃一盆葛饼。中学时体育课跑去店里的说法，是店家流传的逸话，尚未在本人文章中核对。",
+      "zh-Hant": "隨筆《本所兩國》「天神樣」寫到在船橋屋各吃一盆葛餅。中學時體育課跑去店裡的說法，是店家流傳的逸話，尚未在本人文章中核對。"
+    },
+    "sources": [
+      {
+        "title": "船橋屋「船橋屋と文化人」『本所両国』「天神様」",
+        "url": "https://www.funabashiya.co.jp/aboutus/personofculture.php"
+      },
+      {
+        "title": "芥川龍之介『本所両国』",
+        "citation": "芥川龍之介『本所両国』東京日日新聞、1927年5月"
+      }
+    ]
+  },
+  {
+    "id": "kafu-chikuyotei",
+    "writer_id": "kafu",
+    "restaurant_id": "chikuyotei-ginza",
+    "period": {
+      "ja": "日記に記された来店",
+      "zh-Hans": "日记所记的到访",
+      "zh-Hant": "日記所記的造訪"
+    },
+    "years": [
+      1935,
+      1940,
+      1941
+    ],
+    "dish": {
+      "ja": "日記は「飯す」「䬸す」と記す。昭和16年1月15日は、米不足のため芋をまぜた飯が出たと書く。うなぎとまでは、その日の記述では確認していない。",
+      "zh-Hans": "日记写作“饭す”“䬸す”。昭和16年1月15日写到因缺米而端出掺了芋头的饭。那一天的记述未能确认一定是鳗鱼。",
+      "zh-Hant": "日記寫作「飯す」「䬸す」。昭和16年1月15日寫到因缺米而端出摻了芋頭的飯。那一天的記述未能確認一定是鰻魚。"
+    },
+    "note": {
+      "ja": "『断腸亭日乗』昭和10年7月25日に「尾張町竹葉亭に飯す」、昭和15年9月9日と18日に「竹葉亭に䬸す」、昭和16年1月15日に「銀座竹葉亭に飰す」とある。いまの銀座店との同一性は未確定。",
+      "zh-Hans": "《断肠亭日乘》昭和10年7月25日有“尾张町竹叶亭に饭す”，昭和15年9月9日和18日有“竹叶亭に䬸す”，昭和16年1月15日有“银座竹叶亭に飰す”。与现在银座店是否同一，尚未确定。",
+      "zh-Hant": "《斷腸亭日乘》昭和10年7月25日有「尾張町竹葉亭に飯す」，昭和15年9月9日和18日有「竹葉亭に䬸す」，昭和16年1月15日有「銀座竹葉亭に飰す」。與現在銀座店是否同一，尚未確定。"
+    },
+    "sources": [
+      {
+        "title": "永井荷風『断腸亭日乗』昭和10年7月25日",
+        "citation": "永井荷風『断腸亭日乗』昭和十年七月二十五日"
+      },
+      {
+        "title": "断腸亭日乗 摘録（昭和10年7月25日・8月16日）",
+        "url": "https://hgonzaemon.g1.xrea.com/dannchoutei.html"
+      },
+      {
+        "title": "断腸亭日乗wiki 昭和15年9月",
+        "url": "https://kafu.miraheze.org/wiki/%E6%98%AD%E5%92%8C%E5%8D%81%E4%BA%94%E5%B9%B4%E4%B9%9D%E6%9C%88"
+      },
+      {
+        "title": "断腸亭日乗wiki 昭和16年1月15日",
+        "url": "https://kafu.miraheze.org/wiki/%E6%98%AD%E5%92%8C%E5%8D%81%E5%85%AD%E5%B9%B4%E4%B8%80%E6%9C%88"
+      },
+      {
+        "title": "ぐるなび「名作の文引」竹葉亭（日記の引用）",
+        "url": "https://r.gnavi.co.jp/g201103/menu4/"
+      }
+    ]
+  },
+  {
+    "id": "soseki-chikuyotei",
+    "writer_id": "soseki",
+    "restaurant_id": "chikuyotei-ginza",
+    "period": {
+      "ja": "作品中の言及",
+      "zh-Hans": "作品中的提及",
+      "zh-Hant": "作品中的提及"
+    },
+    "years": [],
+    "dish": {
+      "ja": "鰻",
+      "zh-Hans": "鳗鱼",
+      "zh-Hant": "鰻魚"
+    },
+    "note": {
+      "ja": "『吾輩は猫である』で迷亭が「久し振りで東京の鰻でも食っちゃあ。竹葉でも奢りましょう」と言う。漱石本人が店を訪れた記録は、ここでは確認していない。作品中の「竹葉」を、いまの銀座店に結びつけてはいない。",
+      "zh-Hans": "《我是猫》中迷亭说“久し振りで東京の鰻でも食っちゃあ。竹葉でも奢りましょう”。这里没有核对漱石本人到店的记录，也没有把作品中的“竹叶”直接等同于现在的银座店。",
+      "zh-Hant": "《我是貓》中迷亭說「久し振りで東京の鰻でも食っちゃあ。竹葉でも奢りましょう」。這裡沒有核對漱石本人到店的紀錄，也沒有把作品中的「竹葉」直接等同於現在的銀座店。"
+    },
+    "sources": [
+      {
+        "title": "夏目漱石『吾輩は猫である』青空文庫",
+        "url": "https://www.aozora.gr.jp/cards/000148/files/789_14547.html"
+      },
+      {
+        "title": "Wikipedia「竹葉亭」文学における竹葉亭",
+        "url": "https://ja.wikipedia.org/wiki/%E7%AB%B9%E8%91%89%E4%BA%AD"
+      }
+    ]
+  },
+  {
+    "id": "kyoka-chikuyotei",
+    "writer_id": "kyoka",
+    "restaurant_id": "chikuyotei-ginza",
+    "period": {
+      "ja": "作品中の言及",
+      "zh-Hans": "作品中的提及",
+      "zh-Hant": "作品中的提及"
+    },
+    "years": [],
+    "dish": {
+      "ja": "作品では出前の「竹葉」として出る。",
+      "zh-Hans": "作品中以外卖的“竹叶”出现。",
+      "zh-Hant": "作品中以外賣的「竹葉」出現。"
+    },
+    "note": {
+      "ja": "『婦系図』に「お待遠様、と来たのが竹葉」とある。鏡花本人の来店記録は確認していない。",
+      "zh-Hans": "《妇系图》有“お待遠様、と来たのが竹葉”。没有核对镜花本人到店的记录。",
+      "zh-Hant": "《婦系圖》有「お待遠様、と来たのが竹葉」。沒有核對鏡花本人到店的紀錄。"
+    },
+    "sources": [
+      {
+        "title": "泉鏡花『婦系図』青空文庫",
+        "url": "https://www.aozora.gr.jp/cards/000050/files/1087_34456.html"
+      },
+      {
+        "title": "Wikipedia「竹葉亭」文学における竹葉亭",
+        "url": "https://ja.wikipedia.org/wiki/%E7%AB%B9%E8%91%89%E4%BA%AD"
+      }
+    ]
+  },
+  {
+    "id": "ikenami-shiseido",
+    "writer_id": "ikenami",
+    "restaurant_id": "shiseido-parlour-ginza",
+    "period": {
+      "ja": "若いころから",
+      "zh-Hans": "从年轻时起",
+      "zh-Hant": "從年輕時起"
+    },
+    "years": [],
+    "dish": {
+      "ja": "チキンライス、ミートクロケット",
+      "zh-Hans": "鸡肉饭、肉饼",
+      "zh-Hant": "雞肉飯、肉餅"
+    },
+    "note": {
+      "ja": "池波自身の文章として、初めて訪れたときチキンライスが銀の容器で出てきたこと、のちにチキンライスを頼んだことが紹介されている。産経は、昼にミートクロケットやチキンライスを頼んだと店員の話を伝えている。",
+      "zh-Hans": "介绍池波本人文字时提到，初次到访时鸡肉饭盛在银器里端出，后来也点过鸡肉饭。产经新闻转述店员说他白天会点肉饼或鸡肉饭。",
+      "zh-Hant": "介紹池波本人文字時提到，初次到訪時雞肉飯盛在銀器裡端出，後來也點過雞肉飯。產經新聞轉述店員說他白天會點肉餅或雞肉飯。"
+    },
+    "sources": [
+      {
+        "title": "文藝春秋「池波正太郎が好んだチキンライス」",
+        "url": "https://bunshun.jp/bungeishunju/articles/h8782"
+      },
+      {
+        "title": "産経ニュース「資生堂パーラー銀座本店」2016年9月11日",
+        "url": "https://www.sankei.com/article/20160911-PLWURCTHJVOZ7B6WBFNYTI3A4M/2/"
+      },
+      {
+        "title": "池波正太郎『散歩のとき何か食べたくなって』",
+        "citation": "池波正太郎『散歩のとき何か食べたくなって』"
+      }
+    ]
+  },
+  {
+    "id": "mishima-suegen",
+    "writer_id": "mishima",
+    "restaurant_id": "suegen-shinbashi",
+    "period": {
+      "ja": "1970年11月24日",
+      "zh-Hans": "1970年11月24日",
+      "zh-Hant": "1970年11月24日"
+    },
+    "years": [
+      1970
+    ],
+    "dish": {
+      "ja": "鳥鍋の「わ」のコース",
+      "zh-Hans": "鸡肉锅“わ”套餐",
+      "zh-Hant": "雞肉鍋「わ」套餐"
+    },
+    "note": {
+      "ja": "1970年11月24日、楯の会のメンバーと最後の食事をした店とされる。公式サイトも、三島が最後の晩餐に使った店だと記している。",
+      "zh-Hans": "被认为是1970年11月24日与楯之会成员共进最后一餐的店。官网也写明三岛曾在此用最后的晚餐。",
+      "zh-Hant": "被認為是1970年11月24日與楯之會成員共進最後一餐的店。官網也寫明三島曾在此用最後的晚餐。"
+    },
+    "sources": [
+      {
+        "title": "末げん 公式サイト",
+        "url": "https://shinbashi-suegen.com/"
+      },
+      {
+        "title": "Wikipedia「末げん」",
+        "url": "https://ja.wikipedia.org/wiki/%E6%9C%AB%E3%81%92%E3%82%93"
+      },
+      {
+        "title": "Wedge「三島由紀夫の『最後の晩餐』」",
+        "url": "https://wedge.ismedia.jp/articles/-/14689"
+      }
+    ]
+  },
+  {
+    "id": "mishima-katsukichi",
+    "writer_id": "mishima",
+    "restaurant_id": "katsukichi-suidobashi",
+    "period": {
+      "ja": "後楽園のジムの帰り",
+      "zh-Hans": "后乐园健身房归途",
+      "zh-Hant": "後樂園健身房歸途"
+    },
+    "years": [],
+    "dish": {
+      "ja": "牛ロースステーキ定食。ソースを醤油だれに変えたのは三島の希望だった、と店長が語っている。",
+      "zh-Hans": "牛里脊牛排套餐。店长说，把酱汁改成酱油是三岛的要求。",
+      "zh-Hant": "牛里脊牛排套餐。店長說，把醬汁改成醬油是三島的要求。"
+    },
+    "note": {
+      "ja": "文藝春秋の記事が、店長の話として三島の来店と注文を伝えている。",
+      "zh-Hans": "文艺春秋的报道以店长的话，记述三岛到店和点菜。",
+      "zh-Hant": "文藝春秋的報導以店長的話，記述三島到店和點菜。"
+    },
+    "sources": [
+      {
+        "title": "文藝春秋「かつ吉 水道橋店」",
+        "url": "https://bunshun.jp/bungeishunju/articles/h8907"
+      },
+      {
+        "title": "テレビ東京「かつ吉」2019年3月30日",
+        "url": "https://www.tv-tokyo.co.jp/adomachi/backnumber/20190330/139455.html"
+      }
+    ]
+  },
+  {
+    "id": "kawabata-katsukichi",
+    "writer_id": "kawabata",
+    "restaurant_id": "katsukichi-suidobashi",
+    "period": {
+      "ja": "創業者と懇意だった時期",
+      "zh-Hans": "与创业者相熟的时期",
+      "zh-Hant": "與創業者相熟的時期"
+    },
+    "years": [],
+    "note": {
+      "ja": "文藝春秋は、川端が揮毫した「亥」の字が店に飾られていると記す。テレビ東京も川端が通った店だと伝えている。食べたものの具体名は確認していない。",
+      "zh-Hans": "文艺春秋记载，川端题写的“亥”字挂在店内。东京电视台也说川端曾光顾。具体吃过什么，未能确认。",
+      "zh-Hant": "文藝春秋記載，川端題寫的「亥」字掛在店內。東京電視台也說川端曾光顧。具體吃過什麼，未能確認。"
+    },
+    "sources": [
+      {
+        "title": "文藝春秋「かつ吉 水道橋店」",
+        "url": "https://bunshun.jp/bungeishunju/articles/h8907"
+      },
+      {
+        "title": "テレビ東京「かつ吉」2019年3月30日",
+        "url": "https://www.tv-tokyo.co.jp/adomachi/backnumber/20190330/139455.html"
+      }
+    ]
+  },
+  {
+    "id": "ango-sometaro",
+    "writer_id": "ango",
+    "restaurant_id": "sometaro-asakusa",
+    "period": {
+      "ja": "『青春論』に記された来店",
+      "zh-Hans": "《青春论》所记的到访",
+      "zh-Hant": "《青春論》所記的造訪"
+    },
+    "years": [
+      1942
+    ],
+    "dish": {
+      "ja": "お好み焼",
+      "zh-Hans": "大阪烧",
+      "zh-Hant": "大阪燒"
+    },
+    "note": {
+      "ja": "『青春論』に「浅草の染太郎というウチで淀橋太郎氏と話をした。この染太郎はお好み焼屋だが」とある。",
+      "zh-Hans": "《青春论》写到“浅草の染太郎というウチで淀桥太郎氏と话をした。この染太郎はお好み焼屋だが”。",
+      "zh-Hant": "《青春論》寫到「淺草の染太郎というウチで淀橋太郎氏と話をした。この染太郎はお好み焼屋だが」。"
+    },
+    "sources": [
+      {
+        "title": "坂口安吾『青春論』青空文庫",
+        "url": "https://www.aozora.gr.jp/cards/001095/files/42624_21406.html"
+      },
+      {
+        "title": "文藝春秋「染太郎」",
+        "url": "https://crea.bunshun.jp/articles/-/59742"
+      }
+    ]
+  },
+  {
+    "id": "murakami-imoya",
+    "writer_id": "murakami",
+    "restaurant_id": "imoya-jinbocho",
+    "period": {
+      "ja": "ジャズ喫茶で働いていたころ",
+      "zh-Hans": "在爵士咖啡馆打工的时期",
+      "zh-Hant": "在爵士咖啡館打工的時期"
+    },
+    "years": [],
+    "dish": {
+      "ja": "天ぷら",
+      "zh-Hans": "天妇罗",
+      "zh-Hant": "天婦羅"
+    },
+    "note": {
+      "ja": "村上春樹が『スイング25年の歩み』（1983年）に書いた、とする二次資料がある。その冊子そのものは見ていない。店はいもや本店として閉店している。",
+      "zh-Hans": "有二手资料称村上春树在《スイング25年の歩み》（1983年）中写过此事。那本小册子本身没有看到。该店已作为いもや本店停业。",
+      "zh-Hant": "有二手資料稱村上春樹在《スイング25年の歩み》（1983年）中寫過此事。那本小冊子本身沒有看到。該店已作為いもや本店歇業。"
+    },
+    "sources": [
+      {
+        "title": "週刊朝鮮「村上春樹の700円の食堂」2016年1月3日",
+        "url": "http://weekly.chosun.com/news/articleView.html?idxno=9444"
+      },
+      {
+        "title": "村上春樹のジャズ喫茶を歩く（『スイング25年の歩み』への言及）",
+        "url": "https://www.tokyo-kurenaidan.com/haruki-jazz2.htm"
+      },
+      {
+        "title": "Time Out「Ten Tokyo restaurants loved by the literati」",
+        "url": "https://www.timeout.com/tokyo/restaurants/ten-tokyo-restaurants-loved-by-literary-giants"
+      },
+      {
+        "title": "開店閉店.com「いもや 本店」",
+        "url": "https://kaiten-heiten.com/imoya/"
+      }
+    ]
+  },
+  {
+    "id": "dazai-kamiya",
+    "writer_id": "dazai",
+    "restaurant_id": "kamiya-bar-asakusa",
+    "period": {
+      "ja": "作品中の言及",
+      "zh-Hans": "作品中的提及",
+      "zh-Hant": "作品中的提及"
+    },
+    "years": [],
+    "dish": {
+      "ja": "電気ブラン",
+      "zh-Hans": "电气白兰地",
+      "zh-Hant": "電氣白蘭地"
+    },
+    "note": {
+      "ja": "『人間失格』第一の手記に「酔いの早く発するのは、電気ブランの右に出るものはない」とある。本文に「神谷バー」の店名は出てこない。電気ブランは神谷バーの酒である。太宰本人が店を訪れた記録は、ここでは確認していない。",
+      "zh-Hans": "《人间失格》第一手记有“酔いの早く発するのは、電気ブランの右に出るものはない”。正文没有出现“神谷バー”店名。电气白兰地是神谷酒吧的酒。这里没有核对太宰本人到店的记录。",
+      "zh-Hant": "《人間失格》第一手記有「酔いの早く発するのは、電気ブランの右に出るものはない」。正文沒有出現「神谷バー」店名。電氣白蘭地是神谷酒吧的酒。這裡沒有核對太宰本人到店的紀錄。"
+    },
+    "sources": [
+      {
+        "title": "太宰治『人間失格』青空文庫",
+        "url": "https://www.aozora.gr.jp/cards/000035/files/301_14912.html"
+      },
+      {
+        "title": "Wikipedia「電気ブラン」",
+        "url": "https://ja.wikipedia.org/wiki/%E9%9B%BB%E6%B0%97%E3%83%96%E3%83%A9%E3%83%B3"
+      },
+      {
+        "title": "神谷バー 公式サイト",
+        "url": "https://www.kamiya-bar.com/"
+      }
+    ]
+  },
+  {
+    "id": "soseki-habutae",
+    "writer_id": "soseki",
+    "restaurant_id": "habutae-nippori",
+    "period": {
+      "ja": "作品中の言及",
+      "zh-Hans": "作品中的提及",
+      "zh-Hant": "作品中的提及"
+    },
+    "years": [],
+    "dish": {
+      "ja": "団子",
+      "zh-Hans": "团子",
+      "zh-Hant": "糰子"
+    },
+    "note": {
+      "ja": "『吾輩は猫である』に「芋坂へ行って団子を食いましょうか」「主人は芋坂の団子を喰って帰って来て」とある。本文は店名「羽二重団子」を書いていない。店の資料は、この芋坂の団子を当店のこととしている。漱石本人が店を訪れた記録は、ここでは確認していない。",
+      "zh-Hans": "《我是猫》有“芋坂へ行って団子を食いましょうか”“主人は芋坂の団子を喰って帰って来て”。正文没有写出店名“羽二重团子”。店家资料把这处芋坂团子当作本店。这里没有核对漱石本人到店的记录。",
+      "zh-Hant": "《我是貓》有「芋坂へ行って団子を食いましょうか」「主人は芋坂の団子を喰って帰って来て」。正文沒有寫出店名「羽二重糰子」。店家資料把這處芋坂糰子當作本店。這裡沒有核對漱石本人到店的紀錄。"
+    },
+    "sources": [
+      {
+        "title": "夏目漱石『吾輩は猫である』青空文庫",
+        "url": "https://www.aozora.gr.jp/cards/000148/files/789_14547.html"
+      },
+      {
+        "title": "羽二重団子「文学作品と当店」",
+        "url": "https://habutae.jp/bunngaku-touten/"
+      },
+      {
+        "title": "羽二重団子 本店メニュー",
+        "url": "https://habutae.jp/wp-content/uploads/2019/05/%E7%BE%BD%E4%BA%8C%E9%87%8D%E5%9B%A3%E5%AD%90%E6%9C%AC%E5%BA%97%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC.pdf"
+      }
+    ]
+  },
+  {
+    "id": "shiki-habutae",
+    "writer_id": "shiki",
+    "restaurant_id": "habutae-nippori",
+    "period": {
+      "ja": "1901年9月4日",
+      "zh-Hans": "1901年9月4日",
+      "zh-Hant": "1901年9月4日"
+    },
+    "years": [
+      1901
+    ],
+    "dish": {
+      "ja": "芋坂団子。あん付き三本、焼き一本。",
+      "zh-Hans": "芋坂团子。带馅三串、烤的一串。",
+      "zh-Hant": "芋坂糰子。帶餡三串、烤的一串。"
+    },
+    "note": {
+      "ja": "岩波文庫『仰臥漫録』の試し読みに、明治34年9月4日の食事として団子の記述が見える。店のメニューは「あん付き3本、焼き1本を食う（これにつき悶着あり）」と引き、芋坂団子を当店のこととしている。",
+      "zh-Hans": "岩波文库《仰臥漫录》试读可见明治34年9月4日饮食中有团子。店家菜单引用“あん付き3本、焼き1本を食う（これにつき悶着あり）”，并把芋坂团子当作本店。",
+      "zh-Hant": "岩波文庫《仰臥漫錄》試讀可見明治34年9月4日飲食中有糰子。店家菜單引用「あん付き3本、焼き1本を食う（これにつき悶着あり）」，並把芋坂糰子當作本店。"
+    },
+    "sources": [
+      {
+        "title": "正岡子規『仰臥漫録』明治34年9月4日（岩波文庫の試し読み）",
+        "url": "https://www.iwanami.co.jp/moreinfo/tachiyomi/3600420.pdf"
+      },
+      {
+        "title": "羽二重団子 本店メニュー",
+        "url": "https://habutae.jp/wp-content/uploads/2019/05/%E7%BE%BD%E4%BA%8C%E9%87%8D%E5%9B%A3%E5%AD%90%E6%9C%AC%E5%BA%97%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC.pdf"
+      },
+      {
+        "title": "羽二重団子「文学作品と当店」",
+        "url": "https://habutae.jp/bunngaku-touten/"
+      }
+    ]
+  },
+  {
+    "id": "shiba-habutae",
+    "writer_id": "shiba",
+    "restaurant_id": "habutae-nippori",
+    "period": {
+      "ja": "作品中の言及",
+      "zh-Hans": "作品中的提及",
+      "zh-Hant": "作品中的提及"
+    },
+    "years": [],
+    "dish": {
+      "ja": "団子",
+      "zh-Hans": "团子",
+      "zh-Hant": "糰子"
+    },
+    "note": {
+      "ja": "『坂の上の雲』終章で、秋山真之が根岸の茶屋で団子を食べる場面がある。本文は「藤の木茶屋」「羽二重団子」と書く、とする資料がある。司馬本人が店を訪れた記録は確認していない。",
+      "zh-Hans": "《坂上之云》终章有秋山真之在根岸茶屋吃团子的场面。有资料称正文写作“藤の木茶屋”“羽二重団子”。没有核对司马本人到店的记录。",
+      "zh-Hant": "《坂上之雲》終章有秋山真之在根岸茶屋吃糰子的場面。有資料稱正文寫作「藤の木茶屋」「羽二重団子」。沒有核對司馬本人到店的紀錄。"
+    },
+    "sources": [
+      {
+        "title": "羽二重団子「坂の上の雲」",
+        "url": "https://habutae.jp/sakanouenokumo/"
+      },
+      {
+        "title": "坂の上の雲ゆかりの地「羽二重団子」",
+        "url": "http://www.sakanouenokumo.com/habutae.htm"
+      },
+      {
+        "title": "司馬遼太郎『坂の上の雲』「雨の坂」の引用",
+        "url": "http://www.shigin.com/hiroaki/tora-dokusyo-04-02/Chapter_4/15.htm"
+      }
+    ]
+  },
+  {
+    "id": "osaka-ladrio",
+    "writer_id": "osaka",
+    "restaurant_id": "ladrio-jinbocho",
+    "period": {
+      "ja": "大学時代から。直木賞の連絡を受けた店",
+      "zh-Hans": "从大学时代起。接到直木奖通知的店",
+      "zh-Hant": "從大學時代起。接到直木獎通知的店"
+    },
+    "years": [
+      1987
+    ],
+    "dish": {
+      "ja": "ウィンナーコーヒー",
+      "zh-Hans": "维也纳咖啡",
+      "zh-Hant": "維也納咖啡"
+    },
+    "note": {
+      "ja": "文藝春秋は、逢坂剛が『カディスの赤い星』で直木賞受賞の連絡をラドリオで受けたと記し、本人の文章として、同店でフラメンコのギターを聴いたことが執筆のきっかけになったと引く。第96回直木賞は1986年下半期の選考で、受賞の公表は1987年。千代田区の観光サイトも、この店で直木賞の発表を待ったという逸話を記す。",
+      "zh-Hans": "文艺春秋记载，逢坂刚在ラドリオ接到《加的斯的红星》获得直木奖的通知，并引用他本人的文字：在该店听到弗拉门戈吉他，成为写作契机。第96届直木奖是1986年下半期的评选，获奖公布在1987年。千代田区观光网站也记载他在此等候直木奖发表。",
+      "zh-Hant": "文藝春秋記載，逢坂剛在ラドリオ接到《加的斯的紅星》獲得直木獎的通知，並引用他本人的文字：在該店聽到佛朗明哥吉他，成為寫作契機。第96屆直木獎是1986年下半期的評選，獲獎公布在1987年。千代田區觀光網站也記載他在此等候直木獎發表。"
+    },
+    "sources": [
+      {
+        "title": "文藝春秋「ラドリオ」2026年10月11日",
+        "url": "https://crea.bunshun.jp/articles/-/60332"
+      },
+      {
+        "title": "Visit Chiyoda「ラドリオ」",
+        "url": "https://visit-chiyoda.tokyo/app/spot/detail/320"
+      },
+      {
+        "title": "直木賞のすべて「逢坂剛」第96回",
+        "url": "https://prizesworld.com/naoki/jugun/jugun96OG.htm"
+      }
+    ]
+  }
+]

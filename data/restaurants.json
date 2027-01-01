@@ -1,0 +1,311 @@
+[
+  {
+    "id": "daikokuya-ichikawa",
+    "name": "大黒家",
+    "reading": "だいこくや",
+    "address": "千葉県市川市八幡3-26-5",
+    "area": "千葉・市川市",
+    "lat": 35.724419,
+    "lng": 139.927521,
+    "geo_source": "国土地理院 住所検索（八幡三丁目２６番５号）",
+    "category": "japanese",
+    "status": "closed",
+    "closed": "2017-06",
+    "tabelog_url": "https://tabelog.com/chiba/A1202/A120202/12000794/",
+    "note": {
+      "ja": "京成八幡駅近くの日本料理店。2017年6月に閉店。建物はその後「大人の学び舎 大黒家」として使われている。",
+      "zh-Hans": "京成八幡站附近的日本料理店。2017年6月停业。建筑后来用作“大人の学び舎 大黒家”。",
+      "zh-Hant": "京成八幡站附近的日本料理店。2017年6月歇業。建築後來用作「大人の学び舎 大黒家」。"
+    },
+    "sources": [
+      {
+        "title": "食べログ「大黒家」（閉店）",
+        "url": "https://tabelog.com/chiba/A1202/A120202/12000794/"
+      },
+      {
+        "title": "大人の学び舎 大黒家 アクセス",
+        "url": "https://www.ichishin-daikokuya.com/profile/"
+      },
+      {
+        "title": "Wikipedia「永井荷風」注：大黒家は2017年6月をもって閉店",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B0%B8%E4%BA%95%E8%8D%B7%E9%A2%A8"
+      }
+    ]
+  },
+  {
+    "id": "funabashiya-kameido",
+    "name": "船橋屋 亀戸天神前本店",
+    "reading": "ふなばしや",
+    "address": "東京都江東区亀戸3-2-14",
+    "area": "東京・江東区",
+    "lat": 35.701607,
+    "lng": 139.819992,
+    "geo_source": "国土地理院 住所検索",
+    "category": "other",
+    "status": "open",
+    "note": {
+      "ja": "亀戸天神のそばのくず餅の店。公式サイトは本店の住所と営業時間を掲載している。",
+      "zh-Hans": "龟户天神旁的葛饼店。官网刊有本店地址和营业时间。",
+      "zh-Hant": "龜戶天神旁的葛餅店。官網刊有本店地址和營業時間。"
+    },
+    "sources": [
+      {
+        "title": "船橋屋「亀戸天神前本店」",
+        "url": "https://funabashiya.co.jp/accessmap/shop01.php"
+      }
+    ]
+  },
+  {
+    "id": "chikuyotei-ginza",
+    "name": "竹葉亭 銀座店",
+    "reading": "ちくようてい",
+    "address": "東京都中央区銀座5-8-3",
+    "area": "東京・中央区",
+    "lat": 35.670845,
+    "lng": 139.765274,
+    "geo_source": "国土地理院 住所検索",
+    "category": "japanese",
+    "status": "open",
+    "note": {
+      "ja": "うなぎの店。公式の店舗案内は銀座5-8-3。荷風の日記は「尾張町竹葉亭」「銀座竹葉亭」と書く。明治28年に尾張町へ支店ができ、のちの店舗一覧にも尾張町の銀座東店がある。いまの銀座店がその建物と同じかどうかは、参照した資料では確定できなかった。",
+      "zh-Hans": "鳗鱼店。官方店铺介绍为银座5-8-3。荷风日记写作“尾张町竹叶亭”“银座竹叶亭”。明治28年在尾张町开设分店，后来的店铺一览也有尾张町的银座东店。现在的银座店是否就是那栋建筑，查阅的资料未能确定。",
+      "zh-Hant": "鰻魚店。官方店鋪介紹為銀座5-8-3。荷風日記寫作「尾張町竹葉亭」「銀座竹葉亭」。明治28年在尾張町開設分店，後來的店鋪一覽也有尾張町的銀座東店。現在的銀座店是否就是那棟建築，查閱的資料未能確定。"
+    },
+    "sources": [
+      {
+        "title": "竹葉亭 銀座店 店舗案内",
+        "url": "https://g201101.gorp.jp/"
+      },
+      {
+        "title": "Wikipedia「竹葉亭」歴史と現行の店舗",
+        "url": "https://ja.wikipedia.org/wiki/%E7%AB%B9%E8%91%89%E4%BA%AD"
+      }
+    ]
+  },
+  {
+    "id": "shiseido-parlour-ginza",
+    "name": "資生堂パーラー 銀座本店",
+    "reading": "しせいどうぱーらー",
+    "address": "東京都中央区銀座8-8-3",
+    "area": "東京・中央区",
+    "lat": 35.668514,
+    "lng": 139.761978,
+    "geo_source": "国土地理院 住所検索",
+    "category": "western",
+    "status": "open",
+    "note": {
+      "ja": "銀座の洋食店。公式サイトは銀座8-8-3、東京銀座資生堂ビルと記す。ソーダファウンテンの創業地も同じ番地とされる。",
+      "zh-Hans": "银座的西餐馆。官网记为银座8-8-3、东京银座资生堂大楼。苏打水柜台的创业地也被记为同一地址。",
+      "zh-Hant": "銀座的西餐館。官網記為銀座8-8-3、東京銀座資生堂大樓。蘇打水櫃台的創業地也被記為同一地址。"
+    },
+    "sources": [
+      {
+        "title": "資生堂パーラー 銀座本店のご案内",
+        "url": "https://parlour.shiseido.co.jp/ginza/"
+      },
+      {
+        "title": "資生堂パーラー 銀座本店レストラン",
+        "url": "https://parlour.shiseido.co.jp/shoplist/restaurantginza/"
+      },
+      {
+        "title": "資生堂パーラーの歴史",
+        "url": "https://parlour.shiseido.co.jp/history/"
+      },
+      {
+        "title": "資生堂パーラー 伝統メニュー",
+        "url": "https://parlour.shiseido.co.jp/restaurants/traditionalmenu/index.html"
+      }
+    ]
+  },
+  {
+    "id": "suegen-shinbashi",
+    "name": "新橋 末げん",
+    "reading": "すえげん",
+    "address": "東京都港区新橋2-15-7",
+    "area": "東京・港区",
+    "lat": 35.666443,
+    "lng": 139.756134,
+    "geo_source": "国土地理院 住所検索（新橋二丁目１５番。号までの座標は得られなかった）",
+    "geo_precision": "block",
+    "category": "japanese",
+    "status": "open",
+    "note": {
+      "ja": "鶏料理の店。公式サイトが住所と営業を掲載している。座標は番地までの代表点。",
+      "zh-Hans": "鸡肉料理店。官网刊有地址和营业信息。坐标是街区代表点。",
+      "zh-Hant": "雞肉料理店。官網刊有地址和營業資訊。座標是街區代表點。"
+    },
+    "sources": [
+      {
+        "title": "末げん 公式サイト",
+        "url": "https://shinbashi-suegen.com/"
+      },
+      {
+        "title": "Wikipedia「末げん」",
+        "url": "https://ja.wikipedia.org/wiki/%E6%9C%AB%E3%81%92%E3%82%93"
+      }
+    ]
+  },
+  {
+    "id": "katsukichi-suidobashi",
+    "name": "かつ吉 水道橋店",
+    "reading": "かつきち",
+    "address": "東京都文京区本郷1-4-1 全水道会館ビルB1",
+    "area": "東京・文京区",
+    "lat": 35.703156,
+    "lng": 139.755646,
+    "geo_source": "国土地理院 住所検索",
+    "category": "japanese",
+    "status": "open",
+    "note": {
+      "ja": "水道橋のとんかつ店。公式サイトが住所と営業時間を掲載している。",
+      "zh-Hans": "水道桥的炸猪排店。官网刊有地址和营业时间。",
+      "zh-Hant": "水道橋的炸豬排店。官網刊有地址和營業時間。"
+    },
+    "sources": [
+      {
+        "title": "かつ吉 水道橋店 公式サイト",
+        "url": "https://katsukichi.owst.jp/"
+      }
+    ]
+  },
+  {
+    "id": "sometaro-asakusa",
+    "name": "風流お好み焼 染太郎",
+    "reading": "そめたろう",
+    "address": "東京都台東区西浅草2-2-2",
+    "area": "東京・台東区",
+    "lat": 35.71191,
+    "lng": 139.790833,
+    "geo_source": "国土地理院 住所検索",
+    "category": "other",
+    "status": "open",
+    "note": {
+      "ja": "浅草のお好み焼き店。文藝春秋の記事（2026年9月掲載、初出2023年）が住所を台東区西浅草2-2-2と記している。公式サイトは準備中の表示だった。",
+      "zh-Hans": "浅草的大阪烧店。文艺春秋的文章（2026年9月刊出，初出2023年）把地址记为台东区西浅草2-2-2。官网当时显示准备中。",
+      "zh-Hant": "淺草的大阪燒店。文藝春秋的文章（2026年9月刊出，初出2023年）把地址記為台東區西淺草2-2-2。官網當時顯示準備中。"
+    },
+    "sources": [
+      {
+        "title": "文藝春秋「坂口安吾が好んだ染太郎」",
+        "url": "https://crea.bunshun.jp/articles/-/59742"
+      }
+    ]
+  },
+  {
+    "id": "imoya-jinbocho",
+    "name": "いもや 本店",
+    "reading": "いもや",
+    "address": "東京都千代田区神田神保町2-16",
+    "area": "東京・千代田区",
+    "lat": 35.697315,
+    "lng": 139.757278,
+    "geo_source": "国土地理院 住所検索（神田神保町二丁目１６番）",
+    "category": "japanese",
+    "status": "closed",
+    "closed": "2017-02",
+    "note": {
+      "ja": "神保町の天ぷら店。開店閉店.comは本店の住所を神田神保町2丁目16、閉店を2017年2月末とする。Jタウンネットは、2丁目の天ぷらいもやが2017年2月末に休業し、残る天丼・とんかつの店が2018年3月31日に閉店したと記す。産経は2018年3月31日、直営店の閉店を報じた。",
+      "zh-Hans": "神保町的天妇罗店。開店閉店.com记载本店地址为神田神保町2丁目16，2017年2月底停业。Jタウンネット记载，2丁目的天妇罗いもや于2017年2月底停业，剩下的天丼店和炸猪排店于2018年3月31日停业。产经新闻在2018年3月31日报道了直营店停业。",
+      "zh-Hant": "神保町的天婦羅店。開店閉店.com記載本店地址為神田神保町2丁目16，2017年2月底歇業。Jタウンネット記載，2丁目的天婦羅いもや於2017年2月底歇業，剩下的天丼店和炸豬排店於2018年3月31日歇業。產經新聞在2018年3月31日報導了直營店歇業。"
+    },
+    "sources": [
+      {
+        "title": "開店閉店.com「いもや 本店」",
+        "url": "https://kaiten-heiten.com/imoya/"
+      },
+      {
+        "title": "Jタウンネット「天丼いもや」「とんかついもや」閉店",
+        "url": "https://j-town.net/2018/02/27256511.html?p=all"
+      },
+      {
+        "title": "産経ニュース「神保町『いもや』きょう閉店」2018年3月31日",
+        "url": "https://www.sankei.com/article/20180331-NOUOSHINU5K5JGWKR6VMA7MKTY/"
+      }
+    ]
+  },
+  {
+    "id": "kamiya-bar-asakusa",
+    "name": "神谷バー",
+    "reading": "かみやばー",
+    "address": "東京都台東区浅草1-1-1",
+    "area": "東京・台東区",
+    "lat": 35.710876,
+    "lng": 139.79747,
+    "geo_source": "国土地理院 住所検索",
+    "category": "cafe",
+    "status": "open",
+    "note": {
+      "ja": "浅草のバー。公式サイトが住所と営業を掲載している。",
+      "zh-Hans": "浅草的酒吧。官网刊有地址和营业信息。",
+      "zh-Hant": "淺草的酒吧。官網刊有地址和營業資訊。"
+    },
+    "sources": [
+      {
+        "title": "神谷バー 公式サイト",
+        "url": "https://www.kamiya-bar.com/"
+      }
+    ]
+  },
+  {
+    "id": "habutae-nippori",
+    "name": "羽二重団子 本店",
+    "reading": "はぶたえだんご",
+    "address": "東京都荒川区東日暮里5-54-3",
+    "area": "東京・荒川区",
+    "lat": 35.726727,
+    "lng": 139.773712,
+    "geo_source": "国土地理院 住所検索",
+    "category": "other",
+    "status": "open",
+    "note": {
+      "ja": "日暮里の団子店。公式サイトは2019年5月18日に本店がリニューアル開店したと記し、営業時間を掲載している。",
+      "zh-Hans": "日暮里的团子店。官网记载本店于2019年5月18日重新开业，并刊有营业时间。",
+      "zh-Hant": "日暮里的糰子店。官網記載本店於2019年5月18日重新開業，並刊有營業時間。"
+    },
+    "sources": [
+      {
+        "title": "羽二重団子 公式サイト",
+        "url": "https://habutae.jp/"
+      },
+      {
+        "title": "羽二重団子「文学作品と当店」",
+        "url": "https://habutae.jp/bunngaku-touten/"
+      },
+      {
+        "title": "羽二重団子 本店メニュー（子規・漱石の記述）",
+        "url": "https://habutae.jp/wp-content/uploads/2019/05/%E7%BE%BD%E4%BA%8C%E9%87%8D%E5%9B%A3%E5%AD%90%E6%9C%AC%E5%BA%97%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC.pdf"
+      }
+    ]
+  },
+  {
+    "id": "ladrio-jinbocho",
+    "name": "ラドリオ",
+    "reading": "らどりお",
+    "address": "東京都千代田区神田神保町1-3",
+    "area": "東京・千代田区",
+    "lat": 35.695683,
+    "lng": 139.759888,
+    "geo_source": "国土地理院 住所検索",
+    "category": "cafe",
+    "status": "open",
+    "note": {
+      "ja": "神保町の喫茶店。千代田区の観光サイトが住所・営業時間を掲載している。2026年の食べログも営業中の店舗として住所を記す。",
+      "zh-Hans": "神保町的咖啡馆。千代田区观光网站刊有地址和营业时间。2026年的食べログ也把该店记为营业中，并刊有地址。",
+      "zh-Hant": "神保町的咖啡館。千代田區觀光網站刊有地址和營業時間。2026年的食べログ也把該店記為營業中，並刊有地址。"
+    },
+    "sources": [
+      {
+        "title": "Visit Chiyoda「ラドリオ」",
+        "url": "https://visit-chiyoda.tokyo/app/spot/detail/320"
+      },
+      {
+        "title": "食べログ「ラドリオ」",
+        "url": "https://tabelog.com/tokyo/A1310/A131003/13006555/"
+      },
+      {
+        "title": "文藝春秋「ラドリオ」2026年10月11日",
+        "url": "https://crea.bunshun.jp/articles/-/60332"
+      }
+    ]
+  }
+]
