@@ -956,5 +956,398 @@
     "tabelog_url": "https://tabelog.com/tokyo/A1314/A131401/13001517/",
     "tabelog_rating": 3.49,
     "tabelog_rating_date": "2027-01-02"
+  },
+  {
+    "id": "yosuko-jinbocho",
+    "name": "揚子江菜館",
+    "reading": "ようすこうさいかん",
+    "address": "東京都千代田区神田神保町1-11-3",
+    "area": "東京・千代田区",
+    "lat": 35.695465,
+    "lng": 139.758499,
+    "geo_source": "国土地理院 住所検索（神田神保町一丁目１１番）",
+    "category": "chinese",
+    "status": "open",
+    "note": {
+      "ja": "神保町の上海料理店。公式サイトのメニューは「池波正太郎の大好物　上海式肉焼きそば」と記す。公式トップには番地が出ておらず、住所は食べログの神田神保町1-11-3を使った。公式は年末年始を12月30日午後3時まで、1月3日から通常営業とする。",
+      "zh-Hans": "神保町的上海菜馆。官网菜单写着“池波正太郎的最爱　上海式肉炒面”。官网首页没有门牌，地址采用食べログ的神田神保町1-11-3。官网写明年末年初营业至12月30日下午3时，1月3日起恢复正常营业。",
+      "zh-Hant": "神保町的上海菜館。官網菜單寫著「池波正太郎的最愛　上海式肉炒麵」。官網首頁沒有門牌，地址採用食べログ的神田神保町1-11-3。官網寫明年末年初營業至12月30日下午3時，1月3日起恢復正常營業。"
+    },
+    "sources": [
+      {
+        "title": "揚子江菜館 公式サイト",
+        "url": "http://www.yosuko.com/"
+      },
+      {
+        "title": "食べログ「揚子江菜館」",
+        "url": "https://tabelog.com/tokyo/A1310/A131003/13000593/"
+      }
+    ],
+    "official_url": "http://www.yosuko.com/",
+    "tabelog_url": "https://tabelog.com/tokyo/A1310/A131003/13000593/",
+    "tabelog_rating": 3.49,
+    "tabelog_rating_date": "2027-01-02"
+  },
+  {
+    "id": "takoume-dotonbori",
+    "name": "たこ梅 本店",
+    "reading": "たこうめ",
+    "address": "大阪府大阪市中央区道頓堀1-1-8",
+    "area": "大阪・中央区",
+    "lat": 34.668831,
+    "lng": 135.505295,
+    "geo_source": "国土地理院 住所検索（道頓堀一丁目１番８号）",
+    "category": "japanese",
+    "status": "open",
+    "note": {
+      "ja": "道頓堀の関東煮（おでん）とたこ甘露煮の店。公式の歩みは弘化元年（1844年）創業とする。平成14年にいったん閉じ、平成19年10月に再開したと公式は書く。食べログは2024年2月から当面、閉店を1時間早めたと記す。",
+      "zh-Hans": "道顿堀的关东煮（大阪式关东煮）与章鱼甘露煮店。官网沿革记为弘化元年（1844年）创业。官网写道，平成14年一度停业，平成19年10月重新开业。食べログ记为自2024年2月起暂时提早1小时打烊。",
+      "zh-Hant": "道頓堀的關東煮（大阪式關東煮）與章魚甘露煮店。官網沿革記為弘化元年（1844年）創業。官網寫道，平成14年一度停業，平成19年10月重新開業。食べログ記為自2024年2月起暫時提早1小時打烊。"
+    },
+    "sources": [
+      {
+        "title": "たこ梅「たこ梅の歩み」",
+        "url": "https://takoume.jp/history"
+      },
+      {
+        "title": "たこ梅「日本一古いオデン屋」",
+        "url": "https://takoume.jp/aboutus"
+      },
+      {
+        "title": "食べログ「たこ梅 本店」",
+        "url": "https://tabelog.com/osaka/A2701/A270202/27013511/"
+      }
+    ],
+    "official_url": "https://takoume.jp/",
+    "tabelog_url": "https://tabelog.com/osaka/A2701/A270202/27013511/",
+    "tabelog_rating": 3.52,
+    "tabelog_rating_date": "2027-01-02"
+  },
+  {
+    "id": "lupin-ginza",
+    "name": "ルパン",
+    "reading": "るぱん",
+    "address": "東京都中央区銀座5-5-11 塚本不動産ビル B1F",
+    "area": "東京・中央区",
+    "lat": 35.670959,
+    "lng": 139.76326,
+    "geo_source": "国土地理院 住所検索（銀座五丁目５番１１号）",
+    "category": "other",
+    "status": "open",
+    "note": {
+      "ja": "銀座のバー。公式の昔噺は1928年開店とする。食べログの住所は銀座5-5-11 塚本不動産ビル B1F。食べログが示す公式URL http://www.lupin.co.jp/ は、2027年1月2日には題名だけが返り、本文は読めなかった。文豪の記述は公式の昔噺ページで確認した。",
+      "zh-Hans": "银座的酒吧。官网旧话记为1928年开业。食べログ地址为银座5-5-11 塚本不动产大厦 B1F。食べログ所示官网 http://www.lupin.co.jp/ 在2027年1月2日只返回标题，读不到正文。文豪相关记述是在官网旧话页面核对的。",
+      "zh-Hant": "銀座的酒吧。官網舊話記為1928年開業。食べログ地址為銀座5-5-11 塚本不動產大廈 B1F。食べログ所示官網 http://www.lupin.co.jp/ 在2027年1月2日只返回標題，讀不到正文。文豪相關記述是在官網舊話頁面核對的。"
+    },
+    "sources": [
+      {
+        "title": "Bar Lupin Ginza 昔噺「銀座・ルパン」",
+        "url": "http://home.u06.itscom.net/lupin/aboutlupin.html"
+      },
+      {
+        "title": "食べログ「ルパン」",
+        "url": "https://tabelog.com/tokyo/A1301/A130101/13002554/"
+      }
+    ],
+    "official_url": "http://home.u06.itscom.net/lupin/aboutlupin.html",
+    "tabelog_url": "https://tabelog.com/tokyo/A1301/A130101/13002554/",
+    "tabelog_rating": 3.63,
+    "tabelog_rating_date": "2027-01-02"
+  },
+  {
+    "id": "manchan-hirosaki",
+    "name": "万茶ン",
+    "reading": "まんちゃん",
+    "address": "青森県弘前市土手町36-6",
+    "area": "青森・弘前市",
+    "lat": 40.602383,
+    "lng": 140.47142,
+    "geo_source": "国土地理院 住所検索（土手町３６番地）。番地の枝番までは一致しなかった。",
+    "category": "cafe",
+    "status": "closed",
+    "closed": "2026-12",
+    "note": {
+      "ja": "弘前・土手町のかくみ小路にあった喫茶店。公式サイトは昭和4年創業とし、太宰治なども来店したと書く。同じ公式ページは令和5年12月11日からの休業を掲げたまま残っている。東奥日報は、2026年12月26日で閉店したと2026年12月31日に報じた。食べログの評価は閉店報道のあとも3.42のまま読めた。",
+      "zh-Hans": "曾位于弘前土手町かくみ小路的喫茶店。官网记为昭和4年创业，并写太宰治等人也曾来店。同一官网页面仍挂着令和5年12月11日起停业的告示。东奥日报于2026年12月31日报道，该店已于2026年12月26日停业。食べログ评分在停业报道之后仍可读到3.42。",
+      "zh-Hant": "曾位於弘前土手町かくみ小路的喫茶店。官網記為昭和4年創業，並寫太宰治等人也曾來店。同一官網頁面仍掛著令和5年12月11日起停業的告示。東奧日報於2026年12月31日報導，該店已於2026年12月26日停業。食べログ評分在停業報導之後仍可讀到3.42。"
+    },
+    "sources": [
+      {
+        "title": "土手の珈琲屋 万茶ン 公式サイト",
+        "url": "https://manchan.jp/"
+      },
+      {
+        "title": "東奥日報「太宰ら愛した喫茶店『万茶ン』閉店」2026年12月31日",
+        "url": "https://topics.smt.docomo.ne.jp/article/toon/region/toon-20261231090007"
+      },
+      {
+        "title": "食べログ「万茶ン」",
+        "url": "https://tabelog.com/aomori/A0202/A020201/2000341/"
+      }
+    ],
+    "official_url": "https://manchan.jp/",
+    "tabelog_url": "https://tabelog.com/aomori/A0202/A020201/2000341/",
+    "tabelog_rating": 3.42,
+    "tabelog_rating_date": "2027-01-02"
+  },
+  {
+    "id": "kuya-ginza",
+    "name": "空也",
+    "reading": "くうや",
+    "address": "東京都中央区銀座6-7-19",
+    "area": "東京・中央区",
+    "lat": 35.670898,
+    "lng": 139.762802,
+    "geo_source": "国土地理院 住所検索（銀座六丁目７番１９号）",
+    "category": "other",
+    "status": "open",
+    "note": {
+      "ja": "銀座の和菓子店。公式は明治17年、上野池之端で創業し、昭和24年に銀座へ移ったと書く。店内で食べる席はなく、持ち帰りが中心。",
+      "zh-Hans": "银座的和果子店。官网记为明治17年在上野池之端创业，昭和24年迁到银座。店内没有座位，以带走为主。",
+      "zh-Hant": "銀座的和菓子店。官網記為明治17年在上野池之端創業，昭和24年遷到銀座。店內沒有座位，以帶走為主。"
+    },
+    "sources": [
+      {
+        "title": "ぎんざ空也「空也について」",
+        "url": "https://www.sorairo-kuya.jp/view/page/aboutkuya"
+      },
+      {
+        "title": "食べログ「空也」",
+        "url": "https://tabelog.com/tokyo/A1301/A130101/13002591/"
+      }
+    ],
+    "official_url": "https://www.sorairo-kuya.jp/view/page/aboutkuya",
+    "tabelog_url": "https://tabelog.com/tokyo/A1301/A130101/13002591/",
+    "tabelog_rating": 3.83,
+    "tabelog_rating_date": "2027-01-02"
+  },
+  {
+    "id": "tsuboya-dogo",
+    "name": "つぼや菓子舗",
+    "reading": "つぼやかしほ",
+    "address": "愛媛県松山市道後湯之町14-23",
+    "area": "愛媛・松山市",
+    "lat": 33.851936,
+    "lng": 132.785187,
+    "geo_source": "国土地理院 住所検索（道後湯之町１４番２３号）",
+    "category": "other",
+    "status": "open",
+    "note": {
+      "ja": "道後の和菓子店。公式は明治16年創業とする。いまの店は道後湯之町14-23で、創業時の場所は公式が道後松ヶ枝町（現在の上人坂）と書く。火曜定休。食べログの店舗情報は火曜も営業と読める箇所があり、公式の定休日を優先した。",
+      "zh-Hans": "道后的和果子店。官网记为明治16年创业。现在的店在道后汤之町14-23，官网把创业时的地点写作道后松枝町（今上人坂）。周二休息。食べログ的店铺信息有一处读作周二也营业，这里以官网休息日为准。",
+      "zh-Hant": "道後的和菓子店。官網記為明治16年創業。現在的店在道後湯之町14-23，官網把創業時的地點寫作道後松枝町（今上人坂）。週二休息。食べログ的店鋪資訊有一處讀作週二也營業，這裡以官網休息日為準。"
+    },
+    "sources": [
+      {
+        "title": "つぼや菓子舗 公式オンラインショップ「道後で138年愛され続けた味」",
+        "url": "https://tsuboya-kashiho.shop-pro.jp/?mode=f1"
+      },
+      {
+        "title": "つぼや菓子舗 店舗情報",
+        "url": "https://tsuboya-kashiho.com/shopinfo/"
+      },
+      {
+        "title": "食べログ「つぼや菓子舗」",
+        "url": "https://tabelog.com/ehime/A3801/A380101/38005712/"
+      }
+    ],
+    "official_url": "https://tsuboya-kashiho.com/",
+    "tabelog_url": "https://tabelog.com/ehime/A3801/A380101/38005712/",
+    "tabelog_rating": 3.43,
+    "tabelog_rating_date": "2027-01-02"
+  },
+  {
+    "id": "matsumotoro-hibiya",
+    "name": "日比谷松本楼",
+    "reading": "ひびやまつもとろう",
+    "address": "東京都千代田区日比谷公園1-2",
+    "area": "東京・千代田区",
+    "lat": 35.672764,
+    "lng": 139.754089,
+    "geo_source": "国土地理院 住所検索（日比谷公園１番）。1-2までは一致しなかった。",
+    "category": "western",
+    "status": "open",
+    "note": {
+      "ja": "日比谷公園の洋食店。公式は1903年、公園の開園とともに創業したと書く。関東大震災と1971年の放火で焼け、再建を重ねている。",
+      "zh-Hans": "日比谷公园的西餐馆。官网记为1903年随公园开园而创业。曾在关东大地震和1971年的纵火中烧毁，后来多次重建。",
+      "zh-Hant": "日比谷公園的西餐廳。官網記為1903年隨公園開園而創業。曾在關東大地震和1971年的縱火中燒毀，後來多次重建。"
+    },
+    "sources": [
+      {
+        "title": "日比谷松本楼「日比谷松本楼の歴史」",
+        "url": "https://matsumotoro.co.jp/history/"
+      },
+      {
+        "title": "食べログ「日比谷松本楼」",
+        "url": "https://tabelog.com/tokyo/A1301/A130102/13002152/"
+      }
+    ],
+    "official_url": "https://matsumotoro.co.jp/",
+    "tabelog_url": "https://tabelog.com/tokyo/A1301/A130102/13002152/",
+    "tabelog_rating": 3.49,
+    "tabelog_rating_date": "2027-01-02"
+  },
+  {
+    "id": "janoichi-nihonbashi",
+    "name": "蛇の市 本店",
+    "reading": "じゃのいち",
+    "address": "東京都中央区日本橋室町1-12-10",
+    "area": "東京・中央区",
+    "lat": 35.686108,
+    "lng": 139.775604,
+    "geo_source": "国土地理院 住所検索（日本橋室町一丁目１２番１０号）",
+    "category": "sushi",
+    "status": "open",
+    "note": {
+      "ja": "日本橋の江戸前鮨。公式は明治22年、屋台「蛇の目鮨」として創業したと書く。食べログは室町1-6-7から1-12-10へ移ったと記す。公式の夜の閉店は午後10時半、食べログは午後10時とする。",
+      "zh-Hans": "日本桥的江户前寿司。官网记为明治22年以摊位“蛇の目鮨”创业。食べログ记为从室町1-6-7迁到1-12-10。官网夜间打烊为晚上10点半，食べログ记为晚上10点。",
+      "zh-Hant": "日本橋的江戶前壽司。官網記為明治22年以攤位「蛇の目鮨」創業。食べログ記為從室町1-6-7遷到1-12-10。官網夜間打烊為晚上10點半，食べログ記為晚上10點。"
+    },
+    "sources": [
+      {
+        "title": "蛇の市本店 公式サイト",
+        "url": "https://jyanoichi.tokyo/"
+      },
+      {
+        "title": "蛇の市「蛇の市について」",
+        "url": "https://jyanoichi.tokyo/%e8%9b%87%e3%81%ae%e5%b8%82%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/"
+      },
+      {
+        "title": "食べログ「蛇の市 本店」",
+        "url": "https://tabelog.com/tokyo/A1302/A130202/13243895/"
+      }
+    ],
+    "official_url": "https://jyanoichi.tokyo/",
+    "tabelog_url": "https://tabelog.com/tokyo/A1302/A130202/13243895/",
+    "tabelog_rating": 3.68,
+    "tabelog_rating_date": "2027-01-02"
+  },
+  {
+    "id": "scott-atami",
+    "name": "レストラン スコット",
+    "reading": "れすとらん すこっと",
+    "address": "静岡県熱海市渚町10-13",
+    "area": "静岡・熱海市",
+    "lat": 35.095516,
+    "lng": 139.074936,
+    "geo_source": "国土地理院 住所検索（渚町１０番１３号）",
+    "category": "western",
+    "status": "open",
+    "note": {
+      "ja": "熱海の洋食店。公式は昭和21年（1946年）開業とする。食べログの店名は「スコット（新館）」。公式の最終入店は昼13時30分、夜19時。食べログの営業時間はこれと一致しない。",
+      "zh-Hans": "热海的西餐馆。官网记为昭和21年（1946年）开业。食べログ店名为“スコット（新館）”。官网最后入店时间为午餐13:30、晚餐19:00。食べログ的营业时间与此不一致。",
+      "zh-Hant": "熱海的西餐廳。官網記為昭和21年（1946年）開業。食べログ店名為「スコット（新館）」。官網最後入店時間為午餐13:30、晚餐19:00。食べログ的營業時間與此不一致。"
+    },
+    "sources": [
+      {
+        "title": "レストラン スコット 公式サイト",
+        "url": "https://restaurant-scott.com/"
+      },
+      {
+        "title": "食べログ「スコット（新館）」",
+        "url": "https://tabelog.com/shizuoka/A2205/A220502/22003041/"
+      }
+    ],
+    "official_url": "https://restaurant-scott.com/",
+    "tabelog_url": "https://tabelog.com/shizuoka/A2205/A220502/22003041/",
+    "tabelog_rating": 3.68,
+    "tabelog_rating_date": "2027-01-02"
+  },
+  {
+    "id": "miharado-ikebukuro",
+    "name": "池袋 三原堂",
+    "reading": "いけぶくろ みはらどう",
+    "address": "東京都豊島区西池袋1-20-4",
+    "area": "東京・豊島区",
+    "lat": 35.731541,
+    "lng": 139.709488,
+    "geo_source": "国土地理院 住所検索（西池袋一丁目２０番４号）",
+    "category": "other",
+    "status": "open",
+    "note": {
+      "ja": "池袋の和菓子店。公式は昭和12年（1937年）創業とする。食べログは2階の甘味処が閉業したと記す。月曜定休。",
+      "zh-Hans": "池袋的和果子店。官网记为昭和12年（1937年）创业。食べログ记为二楼甜品处已经停业。周一休息。",
+      "zh-Hant": "池袋的和菓子店。官網記為昭和12年（1937年）創業。食べログ記為二樓甜品處已經停業。週一休息。"
+    },
+    "sources": [
+      {
+        "title": "池袋 三原堂「三原堂のこだわり」",
+        "url": "https://ikebukuro-miharado.co.jp/about/"
+      },
+      {
+        "title": "食べログ「池袋 三原堂」",
+        "url": "https://tabelog.com/tokyo/A1305/A130501/13003868/"
+      }
+    ],
+    "official_url": "https://ikebukuro-miharado.co.jp/",
+    "tabelog_url": "https://tabelog.com/tokyo/A1305/A130501/13003868/",
+    "tabelog_rating": 3.56,
+    "tabelog_rating_date": "2027-01-02"
+  },
+  {
+    "id": "hanabishi-dogenzaka",
+    "name": "花菱",
+    "reading": "はなびし",
+    "address": "東京都渋谷区道玄坂2-16-7",
+    "area": "東京・渋谷区",
+    "lat": 35.658337,
+    "lng": 139.696686,
+    "geo_source": "国土地理院 住所検索（道玄坂二丁目１６番７号）",
+    "category": "japanese",
+    "status": "open",
+    "note": {
+      "ja": "渋谷・道玄坂のうなぎ店。公式は大正10年創業とする。公式は2026年12月29日から2027年1月3日まで休業し、1月4日から通常営業と書く。",
+      "zh-Hans": "涩谷道玄坂的鳗鱼店。官网记为大正10年创业。官网写明2026年12月29日至2027年1月3日休息，1月4日起恢复正常营业。",
+      "zh-Hant": "澀谷道玄坂的鰻魚店。官網記為大正10年創業。官網寫明2026年12月29日至2027年1月3日休息，1月4日起恢復正常營業。"
+    },
+    "sources": [
+      {
+        "title": "うなぎ花菱 公式サイト",
+        "url": "https://www.hanabishi.tokyo/"
+      },
+      {
+        "title": "うなぎ花菱「花菱のあゆみ」",
+        "url": "https://www.hanabishi.tokyo/history"
+      },
+      {
+        "title": "食べログ「花菱」",
+        "url": "https://tabelog.com/tokyo/A1303/A130301/13043505/"
+      }
+    ],
+    "official_url": "https://www.hanabishi.tokyo/",
+    "tabelog_url": "https://tabelog.com/tokyo/A1303/A130301/13043505/",
+    "tabelog_rating": 3.52,
+    "tabelog_rating_date": "2027-01-02"
+  },
+  {
+    "id": "korian-makino",
+    "name": "湖里庵",
+    "reading": "こりあん",
+    "address": "滋賀県高島市マキノ町海津2307",
+    "area": "滋賀・高島市",
+    "lat": 35.463997,
+    "lng": 136.074203,
+    "geo_source": "国土地理院 住所検索（マキノ町海津２３０７番地）",
+    "category": "japanese",
+    "status": "open",
+    "note": {
+      "ja": "奥琵琶湖・海津の鮒寿しの料理店。宿泊は一日一組。食べログは完全予約制、火曜と第一・第三水曜定休とする。2018年の台風で全壊し、2021年に再建したとする報道がある。",
+      "zh-Hans": "琵琶湖北部海津的鲫鱼寿司料理店。住宿一天只接待一组。食べログ记为完全预约制，周二及第一、第三个周三休息。有报道说2018年台风中全毁，2021年重建。",
+      "zh-Hant": "琵琶湖北部海津的鯽魚壽司料理店。住宿一天只接待一組。食べログ記為完全預約制，週二及第一、第三個週三休息。有報導說2018年颱風中全毀，2021年重建。"
+    },
+    "sources": [
+      {
+        "title": "湖里庵「湖里庵について」",
+        "url": "https://korian.jp/about/"
+      },
+      {
+        "title": "食べログ「湖里庵」",
+        "url": "https://tabelog.com/shiga/A2505/A250501/25000624/"
+      }
+    ],
+    "official_url": "https://korian.jp/",
+    "tabelog_url": "https://tabelog.com/shiga/A2505/A250501/25000624/",
+    "tabelog_rating": 4.3,
+    "tabelog_rating_date": "2027-01-02"
   }
 ]
