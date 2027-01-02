@@ -703,5 +703,258 @@
     "tabelog_url": "https://tabelog.com/tokyo/A1310/A131002/13094001/",
     "tabelog_rating": null,
     "tabelog_rating_date": "2027-01-01"
+  },
+  {
+    "id": "iidaya-nishiasakusa",
+    "name": "どぜう飯田屋",
+    "reading": "どじょういいだや",
+    "address": "東京都台東区西浅草3-3-2",
+    "area": "東京・台東区",
+    "lat": 35.714008,
+    "lng": 139.791565,
+    "geo_source": "国土地理院 住所検索（西浅草三丁目３番２号）",
+    "category": "japanese",
+    "status": "open",
+    "note": {
+      "ja": "西浅草のどじょう料理店。公式サイトは住所と営業時間を掲載し、定休日を水曜日とする。食べログは定休日を火曜日とする。参照日時点で営業中。",
+      "zh-Hans": "西浅草的泥鳅料理店。官网刊有地址和营业时间，定休日为星期三。食べログ则记为星期二。查阅当日仍在营业。",
+      "zh-Hant": "西淺草的泥鰍料理店。官網刊有地址和營業時間，定休日為星期三。食べログ則記為星期二。查閱當日仍在營業。"
+    },
+    "sources": [
+      {
+        "title": "どぜう飯田屋 公式サイト",
+        "url": "https://dozeu-iidaya.com/"
+      },
+      {
+        "title": "食べログ「どぜう飯田屋」",
+        "url": "https://tabelog.com/tokyo/A1311/A131102/13003687/"
+      }
+    ],
+    "official_url": "https://dozeu-iidaya.com/",
+    "tabelog_url": "https://tabelog.com/tokyo/A1311/A131102/13003687/",
+    "tabelog_rating": 3.49,
+    "tabelog_rating_date": "2027-01-02"
+  },
+  {
+    "id": "owariya-asakusa",
+    "name": "尾張屋 本店",
+    "reading": "おわりや",
+    "address": "東京都台東区浅草1-7-1",
+    "area": "東京・台東区",
+    "lat": 35.711369,
+    "lng": 139.79361,
+    "geo_source": "国土地理院 住所検索（浅草一丁目７番１号）",
+    "category": "noodles",
+    "status": "open",
+    "note": {
+      "ja": "雷門通りの蕎麦店。公式サイトは本店の住所を浅草1-7-1とし、1860年創業と記す。支店（浅草1-1-3）とは別の店である。",
+      "zh-Hans": "雷门大街的荞麦面店。官网把本店地址记为浅草1-7-1，并写明1860年创业。与分店（浅草1-1-3）不是同一家。",
+      "zh-Hant": "雷門大街的蕎麥麵店。官網把本店地址記為淺草1-7-1，並寫明1860年創業。與分店（淺草1-1-3）不是同一家。"
+    },
+    "sources": [
+      {
+        "title": "尾張屋 公式サイト",
+        "url": "https://owariya-asakusa.com/"
+      },
+      {
+        "title": "食べログ「尾張屋 本店」",
+        "url": "https://tabelog.com/tokyo/A1311/A131102/13003714/"
+      }
+    ],
+    "official_url": "https://owariya-asakusa.com/",
+    "tabelog_url": "https://tabelog.com/tokyo/A1311/A131102/13003714/",
+    "tabelog_rating": 3.49,
+    "tabelog_rating_date": "2027-01-02"
+  },
+  {
+    "id": "kusunokiya-asakusa",
+    "name": "楠屋（クスノキ屋）",
+    "reading": "くすのきや",
+    "address": "東京都台東区浅草2丁目 ひさご通り（米久本店の並び。番地は未確認）",
+    "area": "東京・台東区",
+    "lat": 35.715919,
+    "lng": 139.793747,
+    "geo_source": "国土地理院 住所検索（米久本店 浅草二丁目１７番１０号）。楠屋自身の番地は確認できず、南條竹則が記す「米久の並び」に合わせた近傍点",
+    "category": "cafe",
+    "status": "closed",
+    "note": {
+      "ja": "千束町の喫茶店。のちにひさご通りで「クスノキ屋」と表記され、一階が洋菓子、二階が喫茶兼レストランだった、と南條竹則が書く。いまは営業していない。閉店年月と番地は、参照した資料では確定できなかった。地図の点は米久本店の近傍である。",
+      "zh-Hans": "千束町的咖啡馆。南条竹则写道，后来在葫芦街写作“クスノキ屋”，一楼卖西点，二楼兼营咖啡与餐厅。现在已经停业。停业年月和门牌，查阅的资料未能确定。地图上的点是米久本店附近。",
+      "zh-Hant": "千束町的咖啡館。南條竹則寫道，後來在葫蘆街寫作「クスノキ屋」，一樓賣西點，二樓兼營咖啡與餐廳。現在已經停業。停業年月和門牌，查閱的資料未能確定。地圖上的點是米久本店附近。"
+    },
+    "sources": [
+      {
+        "title": "南條竹則「文豪と食【14】後編 荷風と泥鰌屋」春陽堂書店",
+        "url": "https://www.shunyodo.co.jp/blog/2021/07/bungo_to_shoku_14_2/"
+      },
+      {
+        "title": "浅草ひさご通り商店街「米久 本店」",
+        "url": "https://asakusa-hisagodori.com/tenpo/yonekyu.html"
+      }
+    ],
+    "official_url": null,
+    "tabelog_url": null,
+    "tabelog_rating": null,
+    "tabelog_rating_date": "2027-01-02"
+  },
+  {
+    "id": "arizona-asakusa",
+    "name": "アリゾナキッチン（旧店）",
+    "reading": "ありぞなきっちん",
+    "address": "東京都台東区浅草1-34-2",
+    "area": "東京・台東区",
+    "lat": 35.712093,
+    "lng": 139.797424,
+    "geo_source": "国土地理院 住所検索（浅草一丁目３４番２号）",
+    "category": "western",
+    "status": "closed",
+    "note": {
+      "ja": "荷風が通った浅草の洋食店。食べログの旧店ページは浅草1-34-2を閉店と記す。2022年に浅草2-7-13で屋号を継ぐ店が開いたとする報道があるが、2027年1月2日には公式サイトを取得できず、食べログの新店ページは掲載保留だった。地図には荷風が通った旧店の所在を置く。",
+      "zh-Hans": "荷风常去的浅草西餐馆。食べログ的旧店页面把浅草1-34-2记为停业。有报道说2022年在浅草2-7-13开设了继承店名的店，但2027年1月2日无法取得官网，食べログ的新店页面为刊登保留。地图放置荷风去过的旧店位置。",
+      "zh-Hant": "荷風常去的淺草西餐廳。食べログ的舊店頁面把淺草1-34-2記為停業。有報導說2022年在淺草2-7-13開設了繼承店名的店，但2027年1月2日無法取得官網，食べログ的新店頁面為刊登保留。地圖放置荷風去過的舊店位置。"
+    },
+    "sources": [
+      {
+        "title": "食べログ「アリゾナ キッチン」（閉店）",
+        "url": "https://tabelog.com/tokyo/A1311/A131102/13010492/"
+      },
+      {
+        "title": "食べログ「アリゾナキッチン」（掲載保留）",
+        "url": "https://tabelog.com/tokyo/A1311/A131102/13280039/"
+      },
+      {
+        "title": "南條竹則「文豪と食【14】後編 荷風と泥鰌屋」春陽堂書店",
+        "url": "https://www.shunyodo.co.jp/blog/2021/07/bungo_to_shoku_14_2/"
+      }
+    ],
+    "official_url": null,
+    "tabelog_url": "https://tabelog.com/tokyo/A1311/A131102/13010492/",
+    "tabelog_rating": 3.09,
+    "tabelog_rating_date": "2027-01-02"
+  },
+  {
+    "id": "sasanoyuki-negishi",
+    "name": "笹乃雪",
+    "reading": "ささのゆき",
+    "address": "東京都台東区根岸2-5-12",
+    "area": "東京・台東区",
+    "lat": 35.724457,
+    "lng": 139.776535,
+    "geo_source": "国土地理院 住所検索（根岸二丁目５番１２号）",
+    "category": "japanese",
+    "status": "open",
+    "note": {
+      "ja": "根岸の豆富料理店。公式サイトは2024年に子規庵隣の根岸2-5-12へ移った現店舗の住所を掲載する。食べログは移転前を根岸2-15-10とする。子規が見た店は、いまの建物と同じ場所とは限らない。",
+      "zh-Hans": "根岸的豆腐料理店。官网刊有2024年迁到子规庵旁根岸2-5-12的现店地址。食べログ把迁址前记为根岸2-15-10。子规所见的店未必就是现在这栋建筑。",
+      "zh-Hant": "根岸的豆腐料理店。官網刊有2024年遷到子規庵旁根岸2-5-12的現店地址。食べログ把遷址前記為根岸2-15-10。子規所見的店未必就是現在這棟建築。"
+    },
+    "sources": [
+      {
+        "title": "笹乃雪 公式サイト",
+        "url": "https://www.sasanoyuki.com/"
+      },
+      {
+        "title": "食べログ「笹乃雪」",
+        "url": "https://tabelog.com/tokyo/A1311/A131104/13285218/"
+      }
+    ],
+    "official_url": "https://www.sasanoyuki.com/",
+    "tabelog_url": "https://tabelog.com/tokyo/A1311/A131104/13285218/",
+    "tabelog_rating": 3.39,
+    "tabelog_rating_date": "2027-01-02"
+  },
+  {
+    "id": "jishoken-tabata",
+    "name": "天然自笑軒",
+    "reading": "てんねんじしょうけん",
+    "address": "東京都北区田端1-17（当時の田端343番地）",
+    "area": "東京・北区",
+    "lat": 35.73539,
+    "lng": 139.760422,
+    "geo_source": "国土地理院 住所検索（田端一丁目１７番）",
+    "category": "japanese",
+    "status": "closed",
+    "closed": "1945-04",
+    "note": {
+      "ja": "田端の割烹。1908年に開業し、1945年4月13日の空襲で焼けて廃業した、とする記述がある。跡地は住宅になり、門の一部が残る。食べログの掲載は見当たらなかった。",
+      "zh-Hans": "田端的日本料理店。有记述称1908年开业，1945年4月13日毁于空袭后停业。原址现为住宅，仍留有部分院门。没有找到食べログ页面。",
+      "zh-Hant": "田端的日本料理店。有記述稱1908年開業，1945年4月13日毀於空襲後停業。原址現為住宅，仍留有部分院門。沒有找到食べログ頁面。"
+    },
+    "sources": [
+      {
+        "title": "Wikipedia「田端文士村」天然自笑軒",
+        "url": "https://ja.wikipedia.org/wiki/%E7%94%B0%E7%AB%AF%E6%96%87%E5%A3%AB%E6%9D%91"
+      },
+      {
+        "title": "芥川比呂志「河童忌」による焼失・廃業の記述を引く記録",
+        "url": "https://jyunku.hatenablog.com/entry/20100911/p1"
+      }
+    ],
+    "official_url": null,
+    "tabelog_url": null,
+    "tabelog_rating": null,
+    "tabelog_rating_date": "2027-01-02"
+  },
+  {
+    "id": "amegen-karatsu",
+    "name": "飴源",
+    "reading": "あめげん",
+    "address": "佐賀県唐津市浜玉町五反田1058-2",
+    "area": "佐賀・唐津市",
+    "lat": 33.441025,
+    "lng": 130.067734,
+    "geo_source": "国土地理院 住所検索（浜玉町五反田１０５８番地。号までの代表点は返らなかった）",
+    "category": "japanese",
+    "status": "open",
+    "note": {
+      "ja": "唐津の川魚・摘草料理店。公式サイトは住所と火曜定休を掲載する。天保9年創業。",
+      "zh-Hans": "唐津的河鱼与野菜料理店。官网刊有地址和周二定休。天保9年创业。",
+      "zh-Hant": "唐津的河魚與野菜料理店。官網刊有地址和週二定休。天保9年創業。"
+    },
+    "sources": [
+      {
+        "title": "川魚・摘草料理 飴源 店舗情報",
+        "url": "https://r.goope.jp/amegen/about"
+      },
+      {
+        "title": "食べログ「飴源」",
+        "url": "https://tabelog.com/saga/A4102/A410201/41000056/"
+      }
+    ],
+    "official_url": "https://r.goope.jp/amegen/",
+    "tabelog_url": "https://tabelog.com/saga/A4102/A410201/41000056/",
+    "tabelog_rating": 3.96,
+    "tabelog_rating_date": "2027-01-02"
+  },
+  {
+    "id": "shina-daimon",
+    "name": "新亜飯店 芝大門店",
+    "reading": "しんあはんてん",
+    "address": "東京都港区芝大門2-3-2",
+    "area": "東京・港区",
+    "lat": 35.656261,
+    "lng": 139.753845,
+    "geo_source": "国土地理院 住所検索（芝大門二丁目３番）",
+    "category": "chinese",
+    "status": "open",
+    "note": {
+      "ja": "芝大門の上海料理店。公式サイトは1969年創業、食べログの開店日は1973年とする。住所は公式・食べログとも芝大門2-3-2。",
+      "zh-Hans": "芝大门的上海菜馆。官网记为1969年创业，食べログ的开业日为1973年。官网与食べログ的地址都是芝大门2-3-2。",
+      "zh-Hant": "芝大門的上海菜館。官網記為1969年創業，食べログ的開業日為1973年。官網與食べログ的地址都是芝大門2-3-2。"
+    },
+    "sources": [
+      {
+        "title": "新亜飯店 芝大門本店 公式サイト",
+        "url": "https://www.shinahanten.com/"
+      },
+      {
+        "title": "食べログ「新亜飯店 芝大門店」",
+        "url": "https://tabelog.com/tokyo/A1314/A131401/13001517/"
+      }
+    ],
+    "official_url": "https://www.shinahanten.com/",
+    "tabelog_url": "https://tabelog.com/tokyo/A1314/A131401/13001517/",
+    "tabelog_rating": 3.49,
+    "tabelog_rating_date": "2027-01-02"
   }
 ]
