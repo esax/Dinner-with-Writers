@@ -11,7 +11,7 @@
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
   <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" />
   <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css" />
-  <link rel="stylesheet" href="css/style.css?v=20270101-4" />
+  <link rel="stylesheet" href="css/style.css?v=20270101-12" />
 </head>
 <body>
   <div id="splash" class="splash" role="dialog" aria-modal="true" aria-labelledby="splash-title">
@@ -83,38 +83,41 @@
       <div class="hud-filter-row" id="filter-panel">
         <div class="filter-sheet-bar">
           <span id="ui-filter-heading">絞り込み</span>
+          <button id="btn-filter-close" class="rpg-close-btn" type="button" aria-label="閉じる">✕</button>
         </div>
-        <div class="writer-filter-group" id="writer-filters"></div>
-        <div class="extra-filters">
-          <div class="search-wrap">
-            <input id="search-input" class="rpg-search" type="search" enterkeyhint="search" autocomplete="off" spellcheck="false" placeholder="店名・文豪・エリアで探す" aria-label="店名・文豪・エリアで探す" />
-            <button id="search-clear" class="search-clear" type="button" hidden aria-label="検索をクリア">✕</button>
+        <div class="filter-sheet-body">
+          <div class="writer-filter-group" id="writer-filters"></div>
+          <div class="extra-filters">
+            <div class="search-wrap">
+              <input id="search-input" class="rpg-search" type="search" enterkeyhint="search" autocomplete="off" spellcheck="false" placeholder="店名・文豪・エリアで探す" aria-label="店名・文豪・エリアで探す" />
+              <button id="search-clear" class="search-clear" type="button" hidden aria-label="検索をクリア">✕</button>
+            </div>
+            <select id="cuisine-select" class="rpg-select" aria-label="Cuisine"></select>
+            <select id="prefecture-select" class="rpg-select" aria-label="都道府県で探す">
+              <option value="all">都道府県で探す</option>
+            </select>
+            <button id="btn-hide-closed" class="rpg-btn toggle-btn" type="button" aria-pressed="false"><span id="ui-hide-closed">閉店を隠す</span></button>
+            <button id="btn-fav" class="rpg-btn fav-hud-btn" type="button">★ <span id="ui-fav-btn">お気に入り</span> (<span id="fav-count">0</span>)</button>
+            <button id="btn-list" class="rpg-btn" type="button"><span id="ui-list-btn">TOP</span></button>
           </div>
-          <select id="cuisine-select" class="rpg-select" aria-label="Cuisine"></select>
-          <select id="prefecture-select" class="rpg-select" aria-label="都道府県で探す">
-            <option value="all">都道府県で探す</option>
-          </select>
-          <button id="btn-hide-closed" class="rpg-btn toggle-btn" type="button" aria-pressed="false"><span id="ui-hide-closed">閉店を隠す</span></button>
-          <button id="btn-fav" class="rpg-btn fav-hud-btn" type="button">★ <span id="ui-fav-btn">お気に入り</span> (<span id="fav-count">0</span>)</button>
-          <button id="btn-list" class="rpg-btn" type="button"><span id="ui-list-btn">TOP</span></button>
-        </div>
-        <div class="year-filter" id="year-filter">
-          <div class="year-filter-head">
-            <span id="ui-year-label">期間</span>
-            <strong id="year-range-label">1959</strong>
-            <button id="btn-year-all" class="rpg-btn year-all-btn" type="button"><span id="ui-year-all">全期間</span></button>
-          </div>
-          <div class="year-sliders">
-            <label class="year-slider-row">
-              <span id="ui-year-from">開始</span>
-              <input id="year-from" type="range" min="1959" max="1959" step="1" value="1959" />
-              <span id="year-from-value">1959</span>
-            </label>
-            <label class="year-slider-row">
-              <span id="ui-year-to">終了</span>
-              <input id="year-to" type="range" min="1959" max="1959" step="1" value="1959" />
-              <span id="year-to-value">1959</span>
-            </label>
+          <div class="year-filter" id="year-filter">
+            <div class="year-filter-head">
+              <span id="ui-year-label">期間</span>
+              <strong id="year-range-label">1959</strong>
+              <button id="btn-year-all" class="rpg-btn year-all-btn" type="button"><span id="ui-year-all">全期間</span></button>
+            </div>
+            <div class="year-sliders">
+              <label class="year-slider-row">
+                <span id="ui-year-from">開始</span>
+                <input id="year-from" type="range" min="1959" max="1959" step="1" value="1959" />
+                <span id="year-from-value">1959</span>
+              </label>
+              <label class="year-slider-row">
+                <span id="ui-year-to">終了</span>
+                <input id="year-to" type="range" min="1959" max="1959" step="1" value="1959" />
+                <span id="year-to-value">1959</span>
+              </label>
+            </div>
           </div>
         </div>
         <div class="filter-sheet-footer">
@@ -188,6 +191,6 @@
   </script>
   <script src="js/portraits.js?v=20270101-10"></script>
   <script src="js/splash.js?v=20270101-10"></script>
-  <script src="js/app.js?v=20270101-10"></script>
+  <script src="js/app.js?v=20270101-12"></script>
 </body>
 </html>

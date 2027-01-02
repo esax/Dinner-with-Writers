@@ -642,6 +642,7 @@
     document.getElementById("ui-filter-btn").textContent = L10N.filterBtn;
     document.getElementById("ui-filter-heading").textContent = L10N.filterBtn;
     document.getElementById("ui-filter-done").textContent = L10N.filterDone;
+    document.getElementById("btn-filter-close").setAttribute("aria-label", L10N.filterDone);
     document.getElementById("ui-hide-closed").textContent = L10N.hideClosed;
     document.getElementById("ui-fav-btn").textContent = L10N.favBtn;
     document.getElementById("ui-fav-title").textContent = L10N.favTitle;
@@ -713,6 +714,7 @@
     });
     document.getElementById("btn-filters").addEventListener("click", () => setFiltersOpen(!document.getElementById("filter-panel").classList.contains("is-open")));
     document.getElementById("btn-filter-done").addEventListener("click", () => setFiltersOpen(false));
+    document.getElementById("btn-filter-close").addEventListener("click", () => setFiltersOpen(false));
     document.getElementById("filter-backdrop").addEventListener("click", () => setFiltersOpen(false));
     document.getElementById("close-status").addEventListener("click", closeStatus);
     document.getElementById("status-backdrop").addEventListener("click", closeStatus);
